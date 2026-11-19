@@ -1,0 +1,58 @@
+name: prices
+
+# Started by Kian's TFSA buy-zone report on claude.ai a few minutes before each report
+# (workflow_dispatch), so GitHub's own timer delays never matter. A push to main runs a test pull.
+on:
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "open, close, night, weekend, weekend_check or manual (blank = from Toronto time)"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths: ["fetch_prices.py", "tickers.csv", "config.json", "requirements.txt", ".github/workflows/prices.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prices
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -q -r requirements.txt
+
+      - name: Previous prices (for the weekend check and to never replace good prices with a failed run)
+        run: |
+          mkdir -p prev
+          if git fetch -q --depth=1 origin prices 2>/dev/null; then
+            git archive FETCH_HEAD | tar -x -C prev
+          fi
+          ls prev || true
+
+      - name: Pull prices
+        run: python fetch_prices.py --slot "${{ inputs.slot }}" --prev prev --out out
+
+      - name: Publish to the prices branch (one commit, replaced every run)
+        run: |
+          cd out
+          git init -q -b prices
+          git config user.name "tfsa-price-robot"
+          git config user.email "tfsa-price-robot@users.noreply.github.com"
+          git add -A
+          git commit -qm "prices $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" prices
+          python -c "import json;s=json.load(open('tfsa_robot_status.json'));print(json.dumps({k:s.get(k) for k in ('slot','ok','quoted','fresh','requested','seconds','yahoo_requests','errors')}))"
