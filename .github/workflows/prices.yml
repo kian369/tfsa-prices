@@ -1,8 +1,15 @@
 name: prices
 
-# Started by Kian's TFSA buy-zone report on claude.ai a few minutes before each report
-# (workflow_dispatch), so GitHub's own timer delays never matter. A push to main runs a test pull.
+# Runs on GitHub's own timer a few minutes before each claude.ai report (10:10, 16:10, 20:10 Toronto),
+# so the report only reads the public prices branch and never needs to log in to GitHub.
+# Toronto times: 09:56 (open; weekend on Sat/Sun), 16:04 (close; weekdays only), 19:56 (night; weekend_check on Sat/Sun).
+# Each time is listed twice in UTC (EST and EDT); the "Which slot" step runs only the one that lands in the Toronto window.
+# workflow_dispatch is kept for manual pulls and fundamentals; a push to main runs a test pull.
 on:
+  schedule:
+    - cron: "56 13,14 * * *"
+    - cron: "4 20,21 * * *"
+    - cron: "56 23,0 * * *"
   workflow_dispatch:
     inputs:
       slot:
@@ -29,17 +36,45 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Which slot (on the timer, only inside a Toronto window)
+        id: when
+        env:
+          EVENT: ${{ github.event_name }}
+          SLOT_IN: ${{ inputs.slot }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import os, datetime as dt
+          from zoneinfo import ZoneInfo
+          if os.environ["EVENT"] != "schedule":
+              print("run=yes"); print("slot=" + os.environ.get("SLOT_IN", ""))
+              raise SystemExit
+          now = dt.datetime.now(ZoneInfo("America/Toronto"))
+          m, wk, slot = now.hour * 60 + now.minute, now.weekday() < 5, ""
+          if 9 * 60 + 40 <= m <= 10 * 60 + 40:
+              slot = "open" if wk else "weekend"
+          elif 15 * 60 + 50 <= m <= 16 * 60 + 50:
+              slot = "close" if wk else ""
+          elif 19 * 60 + 40 <= m <= 20 * 60 + 40:
+              slot = "night" if wk else "weekend_check"
+          print("run=" + ("yes" if slot else "no")); print("slot=" + slot)
+          PY
+          cat "$GITHUB_OUTPUT"
+
       - uses: actions/checkout@v4
+        if: steps.when.outputs.run == 'yes'
 
       - uses: actions/setup-python@v5
+        if: steps.when.outputs.run == 'yes'
         with:
           python-version: "3.12"
           cache: pip
 
       - name: Install
+        if: steps.when.outputs.run == 'yes'
         run: pip install -q -r requirements.txt
 
       - name: Previous prices (for the weekend check and to never replace good prices with a failed run)
+        if: steps.when.outputs.run == 'yes'
         run: |
           mkdir -p prev
           if git fetch -q --depth=1 origin prices 2>/dev/null; then
@@ -48,11 +83,11 @@ jobs:
           ls prev || true
 
       - name: Pull prices
-        if: ${{ inputs.mode != 'fundamentals' }}
-        run: python fetch_prices.py --slot "${{ inputs.slot }}" --prev prev --out out
+        if: ${{ steps.when.outputs.run == 'yes' && inputs.mode != 'fundamentals' }}
+        run: python fetch_prices.py --slot "${{ steps.when.outputs.slot }}" --prev prev --out out
 
       - name: Pull fundamentals (separate branch, never touches the prices branch)
-        if: ${{ inputs.mode == 'fundamentals' }}
+        if: ${{ steps.when.outputs.run == 'yes' && inputs.mode == 'fundamentals' }}
         run: |
           python fetch_fundamentals.py fund
           cd fund
@@ -64,7 +99,7 @@ jobs:
           git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" fundamentals
 
       - name: Publish to the prices branch (one commit, replaced every run)
-        if: ${{ inputs.mode != 'fundamentals' }}
+        if: ${{ steps.when.outputs.run == 'yes' && inputs.mode != 'fundamentals' }}
         run: |
           cd out
           git init -q -b prices
