@@ -23,7 +23,7 @@ import traceback
 from collections import Counter
 from zoneinfo import ZoneInfo
 
-VERSION = "gh-1.0"
+VERSION = "gh-1.1"
 ET = ZoneInfo("America/Toronto")
 UTC = dt.timezone.utc
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -400,6 +400,30 @@ def write_csv(doc, path):
                         g("pre"), tm("pre"), g("post"), tm("post"), int(q["fresh"]), int(q["suspect"])])
 
 
+def crypto_close_ref(yahoo, day):
+    """Crypto prices at 16:00 ET on the last trading day, from Yahoo's hourly chart.
+    Used by the weekend check when no weekday close pull recorded them."""
+    out = {"date": day.isoformat(), "source": "hourly chart at 16:00 ET"}
+    end = dt.datetime.combine(day, dt.time(16, 0), ET).astimezone(UTC).timestamp()
+    for k in CRYPTO:
+        try:
+            r = yahoo.s.get("https://query1.finance.yahoo.com/v8/finance/chart/%s" % MACRO[k],
+                            params={"range": "5d", "interval": "1h"}, timeout=20)
+            yahoo.requests += 1
+            res = ((r.json().get("chart") or {}).get("result") or [{}])[0]
+            bars = zip(res.get("timestamp") or [], (((res.get("indicators") or {}).get("quote") or [{}])[0].get("close") or []))
+            # the bar that starts at 15:00 closes at 16:00; otherwise the last bar that starts before 16:00
+            best = None
+            for t, c in bars:
+                if c and t < end:
+                    best = c
+            out[k] = round(best, 2) if best else None
+        except Exception as e:  # noqa: BLE001
+            log("crypto close ref %s: %s" % (k, e))
+            out[k] = None
+    return out
+
+
 def weekend_check(prev_doc, yahoo, cfg, now, status):
     """Light 18:30 check: crypto (and Sunday futures). Returns a rewritten doc only if something moved."""
     sunday_futures = now.astimezone(ET).weekday() == 6 and now.astimezone(ET).hour >= 18
@@ -408,6 +432,9 @@ def weekend_check(prev_doc, yahoo, cfg, now, status):
     th = cfg["weekend_move"]
     morning = (prev_doc or {}).get("macro") or {}
     friday = ((prev_doc or {}).get("refs") or {}).get("last_trading_close") or {}
+    last_us = ((prev_doc or {}).get("last_session") or {}).get("us")
+    if last_us and friday.get("date") != last_us:  # no close pull on the last trading day: rebuild its crypto close
+        friday = crypto_close_ref(yahoo, dt.date.fromisoformat(last_us))
     moves, reasons = {}, []
     for k in keys:
         q = raw.get(MACRO[k]) or {}
@@ -429,7 +456,9 @@ def weekend_check(prev_doc, yahoo, cfg, now, status):
                 moves["%s vs Friday settle" % k] = round(mv, 2)
                 if abs(mv) >= th[WEEKEND_FUTURES[k]]:
                     reasons.append("%s %+.1f%% vs Friday settle" % (k, mv))
-    status["movement_check"] = {"at": iso(now), "triggered": bool(reasons), "moves": moves, "reasons": reasons}
+    status["movement_check"] = {"at": iso(now), "triggered": bool(reasons), "moves": moves, "reasons": reasons,
+                                "baselines": {"morning": {k: (morning.get(k) or {}).get("price") for k in CRYPTO},
+                                              "last_trading_close": friday}}
     if not reasons:
         return None
     doc = json.loads(json.dumps(prev_doc))

@@ -2,14 +2,19 @@ name: prices
 
 # Runs on GitHub's own timer a few minutes before each claude.ai report (10:10, 16:10, 20:10 Toronto),
 # so the report only reads the public prices branch and never needs to log in to GitHub.
-# Toronto times: 09:56 (open; weekend on Sat/Sun), 16:04 (close; weekdays only), 19:56 (night; weekend_check on Sat/Sun).
+# Toronto times: 09:56 (open; weekend on Sat/Sun), 16:04 (close; weekdays only), 19:56 (night; weekend_check on Sat/Sun),
+# each with a backup run 7 minutes later (10:03, 16:11, 20:03) in case GitHub delays or drops the first one.
+# A backup skips itself when its slot already succeeded in the last 25 minutes, so a slot is pulled once.
 # Each time is listed twice in UTC (EST and EDT); the "Which slot" step runs only the one that lands in the Toronto window.
 # workflow_dispatch is kept for manual pulls and fundamentals; a push to main runs a test pull.
 on:
   schedule:
-    - cron: "56 13,14 * * *"
-    - cron: "4 20,21 * * *"
-    - cron: "56 23,0 * * *"
+    - cron: "56 13,14 * * *"   # 09:56 Toronto
+    - cron: "3 14,15 * * *"    # 10:03 backup
+    - cron: "4 20,21 * * *"    # 16:04
+    - cron: "11 20,21 * * *"   # 16:11 backup
+    - cron: "56 23,0 * * *"    # 19:56
+    - cron: "3 0,1 * * *"      # 20:03 backup
   workflow_dispatch:
     inputs:
       slot:
@@ -82,8 +87,29 @@ jobs:
           fi
           ls prev || true
 
+      - name: Already done? (timer runs only; a backup skips a slot that already succeeded)
+        id: done
+        if: steps.when.outputs.run == 'yes'
+        env:
+          EVENT: ${{ github.event_name }}
+          SLOT: ${{ steps.when.outputs.slot }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, datetime as dt
+          skip = "no"
+          try:
+              s = json.load(open("prev/tfsa_robot_status.json"))
+              age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(s["last_attempt"].replace("Z", "+00:00"))).total_seconds()
+              if os.environ["EVENT"] == "schedule" and s.get("ok") and s.get("slot") == os.environ["SLOT"] and age < 25 * 60:
+                  skip = "yes"
+          except Exception:
+              pass
+          print("skip=" + skip)
+          PY
+          cat "$GITHUB_OUTPUT"
+
       - name: Pull prices
-        if: ${{ steps.when.outputs.run == 'yes' && inputs.mode != 'fundamentals' }}
+        if: ${{ steps.when.outputs.run == 'yes' && steps.done.outputs.skip != 'yes' && inputs.mode != 'fundamentals' }}
         run: python fetch_prices.py --slot "${{ steps.when.outputs.slot }}" --prev prev --out out
 
       - name: Pull fundamentals (separate branch, never touches the prices branch)
@@ -99,7 +125,7 @@ jobs:
           git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" fundamentals
 
       - name: Publish to the prices branch (one commit, replaced every run)
-        if: ${{ steps.when.outputs.run == 'yes' && inputs.mode != 'fundamentals' }}
+        if: ${{ steps.when.outputs.run == 'yes' && steps.done.outputs.skip != 'yes' && inputs.mode != 'fundamentals' }}
         run: |
           cd out
           git init -q -b prices
