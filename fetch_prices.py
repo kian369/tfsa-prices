@@ -518,6 +518,16 @@ def main():
                         raw[s] = q
                 doc = build(slot, tickers, raw, cfg, now, prev_doc)
             doc["source"] = "yahoo: " + ", ".join(sources) + versions()
+            if not a.mock:  # Brent's last daily closes, for the "+12% in 5 sessions" oil rule
+                try:
+                    r = yahoo.s.get("https://query1.finance.yahoo.com/v8/finance/chart/BZ=F",
+                                    params={"range": "15d", "interval": "1d"}, timeout=20)
+                    yahoo.requests += 1
+                    res = (r.json().get("chart") or {}).get("result") or [{}]
+                    cl = [c for c in (((res[0].get("indicators") or {}).get("quote") or [{}])[0].get("close") or []) if c]
+                    doc["macro"]["brent"]["closes"] = [round(c, 2) for c in cl[-8:]]
+                except Exception as e:  # noqa: BLE001
+                    log("brent history: %s" % e)
             doc["fred"] = {} if a.mock else fred_block()
             status.update(ok=doc["counts"]["quoted"] >= 150, quoted=doc["counts"]["quoted"], fresh=doc["counts"]["fresh"],
                           source=doc["source"])
