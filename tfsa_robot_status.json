@@ -1,0 +1,46 @@
+{
+ "last_attempt": "2026-12-06T01:37:20Z",
+ "slot": "weekend_check",
+ "ok": true,
+ "requested": 209,
+ "errors": [],
+ "robot": "gh-1.1",
+ "movement_check": {
+  "at": "2026-12-06T01:37:20Z",
+  "triggered": true,
+  "moves": {
+   "bitcoin since the morning update": -2.9,
+   "bitcoin since the last trading-day close": -10.72,
+   "ether since the morning update": -4.28,
+   "ether since the last trading-day close": -12.32,
+   "solana since the morning update": 0.64,
+   "solana since the last trading-day close": -6.51
+  },
+  "reasons": [
+   "bitcoin -10.7% since the last trading-day close",
+   "ether -12.3% since the last trading-day close",
+   "solana -6.5% since the last trading-day close"
+  ],
+  "baselines": {
+   "morning": {
+    "bitcoin": 44768.05,
+    "ether": 1406.93,
+    "solana": 57.78
+   },
+   "last_trading_close": {
+    "date": "2026-12-04",
+    "source": "hourly chart at 16:00 ET",
+    "bitcoin": 48692.87,
+    "ether": 1535.85,
+    "solana": 62.2
+   }
+  }
+ },
+ "last_success": "2026-12-06T01:37:20Z",
+ "quoted": 209,
+ "fresh": 209,
+ "source": "yahoo: v7-batch (curl_cffi 0.17.0, yahooquery 2.4.1, yfinance 1.8.0)",
+ "seconds": 3.6,
+ "yahoo_requests": 7,
+ "log_tail": []
+}

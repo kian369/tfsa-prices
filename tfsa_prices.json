@@ -1,0 +1,7303 @@
+{
+ "schema": "tfsa-prices/1",
+ "generated_at": "2026-12-06T01:37:20Z",
+ "generated_at_et": "2026-12-05 20:37:20 EST",
+ "slot": "weekend_move",
+ "us_session": "CLOSED",
+ "last_session": {
+  "us": "2026-12-04",
+  "ca": "2026-12-04"
+ },
+ "source": "yahoo: v7-batch (curl_cffi 0.17.0, yahooquery 2.4.1, yfinance 1.8.0)",
+ "robot": {
+  "version": "gh-1.1",
+  "computer": "github-actions",
+  "seconds": 3.6
+ },
+ "counts": {
+  "requested": 209,
+  "quoted": 209,
+  "fresh": 209,
+  "missing": [],
+  "stale": [],
+  "suspect": []
+ },
+ "quotes": {
+  "AAOI": {
+   "yahoo": "AAOI",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NasdaqGM",
+   "market_state": "CLOSED",
+   "name": "Applied Optoelectronics, Inc.",
+   "regular": {
+    "price": 39.25,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 43.73,
+    "change_pct": -10.245
+   },
+   "pre": null,
+   "post": {
+    "price": 38.1932,
+    "time": "2026-12-05T00:59:35Z"
+   },
+   "best": {
+    "price": 38.1932,
+    "session": "post",
+    "time": "2026-12-05T00:59:35Z",
+    "age_min": 325.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 39.25,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "AAPL": {
+   "yahoo": "AAPL",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Apple Inc.",
+   "regular": {
+    "price": 345.87,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 346.85,
+    "change_pct": -0.283
+   },
+   "pre": null,
+   "post": {
+    "price": 344.94,
+    "time": "2026-12-05T00:58:20Z"
+   },
+   "best": {
+    "price": 344.94,
+    "session": "post",
+    "time": "2026-12-05T00:58:20Z",
+    "age_min": 327.1
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 345.87,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ABNB": {
+   "yahoo": "ABNB",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Airbnb, Inc.",
+   "regular": {
+    "price": 180.46,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 182.18,
+    "change_pct": -0.944
+   },
+   "pre": null,
+   "post": {
+    "price": 180.9626,
+    "time": "2026-12-05T00:59:29Z"
+   },
+   "best": {
+    "price": 180.9626,
+    "session": "post",
+    "time": "2026-12-05T00:59:29Z",
+    "age_min": 325.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 180.46,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ABSI": {
+   "yahoo": "ABSI",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Absci Corporation",
+   "regular": {
+    "price": 11.16,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 10.61,
+    "change_pct": 5.184
+   },
+   "pre": null,
+   "post": {
+    "price": 11.05,
+    "time": "2026-12-05T00:44:50Z"
+   },
+   "best": {
+    "price": 11.05,
+    "session": "post",
+    "time": "2026-12-05T00:44:50Z",
+    "age_min": 340.6
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 11.16,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ADBE": {
+   "yahoo": "ADBE",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Adobe Inc.",
+   "regular": {
+    "price": 218.6,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 217.81,
+    "change_pct": 0.363
+   },
+   "pre": null,
+   "post": {
+    "price": 217.5811,
+    "time": "2026-12-05T00:39:34Z"
+   },
+   "best": {
+    "price": 217.5811,
+    "session": "post",
+    "time": "2026-12-05T00:39:34Z",
+    "age_min": 345.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 218.6,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "AEHR": {
+   "yahoo": "AEHR",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqCM",
+   "market_state": "CLOSED",
+   "name": "Aehr Test Systems",
+   "regular": {
+    "price": 51.43,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 57.18,
+    "change_pct": -10.056
+   },
+   "pre": null,
+   "post": {
+    "price": 49.99,
+    "time": "2026-12-05T00:47:38Z"
+   },
+   "best": {
+    "price": 49.99,
+    "session": "post",
+    "time": "2026-12-05T00:47:38Z",
+    "age_min": 337.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 51.43,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "AEVA": {
+   "yahoo": "AEVA",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Aeva Technologies, Inc.",
+   "regular": {
+    "price": 10.82,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 12.27,
+    "change_pct": -11.817
+   },
+   "pre": null,
+   "post": {
+    "price": 10.4892,
+    "time": "2026-12-05T00:00:16Z"
+   },
+   "best": {
+    "price": 10.4892,
+    "session": "post",
+    "time": "2026-12-05T00:00:16Z",
+    "age_min": 385.1
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 10.82,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "AGLT": {
+   "yahoo": "AGLT",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGM",
+   "market_state": "CLOSED",
+   "name": "Agility Robotics, Inc.",
+   "regular": {
+    "price": 8.54,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 8.77,
+    "change_pct": -2.623
+   },
+   "pre": null,
+   "post": {
+    "price": 8.75,
+    "time": "2026-12-05T00:56:09Z"
+   },
+   "best": {
+    "price": 8.75,
+    "session": "post",
+    "time": "2026-12-05T00:56:09Z",
+    "age_min": 329.3
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 8.54,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "AIG": {
+   "yahoo": "AIG",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "American International Group, I",
+   "regular": {
+    "price": 80.25,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 79.56,
+    "change_pct": 0.867
+   },
+   "pre": null,
+   "post": {
+    "price": 80.86,
+    "time": "2026-12-04T23:17:04Z"
+   },
+   "best": {
+    "price": 80.86,
+    "session": "post",
+    "time": "2026-12-04T23:17:04Z",
+    "age_min": 428.3
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 80.25,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ALAB": {
+   "yahoo": "ALAB",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Astera Labs, Inc.",
+   "regular": {
+    "price": 201.43,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 217.5,
+    "change_pct": -7.389
+   },
+   "pre": null,
+   "post": {
+    "price": 195.51,
+    "time": "2026-12-05T00:59:10Z"
+   },
+   "best": {
+    "price": 195.51,
+    "session": "post",
+    "time": "2026-12-05T00:59:10Z",
+    "age_min": 326.2
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 201.43,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "AMAT": {
+   "yahoo": "AMAT",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Applied Materials, Inc.",
+   "regular": {
+    "price": 321.6,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 344.08,
+    "change_pct": -6.533
+   },
+   "pre": null,
+   "post": {
+    "price": 316.5464,
+    "time": "2026-12-05T00:59:04Z"
+   },
+   "best": {
+    "price": 316.5464,
+    "session": "post",
+    "time": "2026-12-05T00:59:04Z",
+    "age_min": 326.3
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 321.6,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "AMBA": {
+   "yahoo": "AMBA",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Ambarella, Inc.",
+   "regular": {
+    "price": 35.47,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 38.18,
+    "change_pct": -7.098
+   },
+   "pre": null,
+   "post": {
+    "price": 35.25,
+    "time": "2026-12-05T00:58:07Z"
+   },
+   "best": {
+    "price": 35.25,
+    "session": "post",
+    "time": "2026-12-05T00:58:07Z",
+    "age_min": 327.3
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 35.47,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "AMD": {
+   "yahoo": "AMD",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Advanced Micro Devices, Inc.",
+   "regular": {
+    "price": 451.14,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 490.488,
+    "change_pct": -8.022
+   },
+   "pre": null,
+   "post": {
+    "price": 441.1,
+    "time": "2026-12-05T00:59:59Z"
+   },
+   "best": {
+    "price": 441.1,
+    "session": "post",
+    "time": "2026-12-05T00:59:59Z",
+    "age_min": 325.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 451.14,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "AMGN": {
+   "yahoo": "AMGN",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Amgen Inc.",
+   "regular": {
+    "price": 485.35,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 477.52,
+    "change_pct": 1.64
+   },
+   "pre": null,
+   "post": {
+    "price": 485.47,
+    "time": "2026-12-05T00:48:40Z"
+   },
+   "best": {
+    "price": 485.47,
+    "session": "post",
+    "time": "2026-12-05T00:48:40Z",
+    "age_min": 336.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 485.35,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "AMKR": {
+   "yahoo": "AMKR",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Amkor Technology, Inc.",
+   "regular": {
+    "price": 33.31,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 36.24,
+    "change_pct": -8.085
+   },
+   "pre": null,
+   "post": {
+    "price": 32.55,
+    "time": "2026-12-05T00:50:39Z"
+   },
+   "best": {
+    "price": 32.55,
+    "session": "post",
+    "time": "2026-12-05T00:50:39Z",
+    "age_min": 334.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 33.31,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "AMZN": {
+   "yahoo": "AMZN",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Amazon.com, Inc.",
+   "regular": {
+    "price": 254.52,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 258.78,
+    "change_pct": -1.646
+   },
+   "pre": null,
+   "post": {
+    "price": 251.9997,
+    "time": "2026-12-05T00:59:50Z"
+   },
+   "best": {
+    "price": 251.9997,
+    "session": "post",
+    "time": "2026-12-05T00:59:50Z",
+    "age_min": 325.6
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 254.52,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ANET": {
+   "yahoo": "ANET",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Arista Networks, Inc.",
+   "regular": {
+    "price": 196.05,
+    "time": "2026-12-04T21:00:03Z",
+    "prev_close": 201.15,
+    "change_pct": -2.535
+   },
+   "pre": null,
+   "post": {
+    "price": 193.5,
+    "time": "2026-12-05T00:59:34Z"
+   },
+   "best": {
+    "price": 193.5,
+    "session": "post",
+    "time": "2026-12-05T00:59:34Z",
+    "age_min": 325.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 196.05,
+    "session": "regular",
+    "time": "2026-12-04T21:00:03Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "APP": {
+   "yahoo": "APP",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Applovin Corporation",
+   "regular": {
+    "price": 387.49,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 400.83,
+    "change_pct": -3.328
+   },
+   "pre": null,
+   "post": {
+    "price": 381.8,
+    "time": "2026-12-05T00:56:18Z"
+   },
+   "best": {
+    "price": 381.8,
+    "session": "post",
+    "time": "2026-12-05T00:56:18Z",
+    "age_min": 329.1
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 387.49,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ARM": {
+   "yahoo": "ARM",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Arm Holdings plc",
+   "regular": {
+    "price": 161.39,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 179.63,
+    "change_pct": -10.154
+   },
+   "pre": null,
+   "post": {
+    "price": 158.24,
+    "time": "2026-12-05T00:59:29Z"
+   },
+   "best": {
+    "price": 158.24,
+    "session": "post",
+    "time": "2026-12-05T00:59:29Z",
+    "age_min": 325.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 161.39,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ASML": {
+   "yahoo": "ASML",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "ASML Holding N.V. - New York Re",
+   "regular": {
+    "price": 1323.35,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 1368.22,
+    "change_pct": -3.279
+   },
+   "pre": null,
+   "post": {
+    "price": 1306.0,
+    "time": "2026-12-05T00:58:55Z"
+   },
+   "best": {
+    "price": 1306.0,
+    "session": "post",
+    "time": "2026-12-05T00:58:55Z",
+    "age_min": 326.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 1323.35,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ASST": {
+   "yahoo": "ASST",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGM",
+   "market_state": "CLOSED",
+   "name": "Strive, Inc.",
+   "regular": {
+    "price": 10.345,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 11.73,
+    "change_pct": -11.807
+   },
+   "pre": null,
+   "post": {
+    "price": 9.8398,
+    "time": "2026-12-05T00:59:56Z"
+   },
+   "best": {
+    "price": 9.8398,
+    "session": "post",
+    "time": "2026-12-05T00:59:56Z",
+    "age_min": 325.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 10.345,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ASTS": {
+   "yahoo": "ASTS",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "AST SpaceMobile, Inc.",
+   "regular": {
+    "price": 27.94,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 30.39,
+    "change_pct": -8.062
+   },
+   "pre": null,
+   "post": {
+    "price": 27.32,
+    "time": "2026-12-05T00:59:15Z"
+   },
+   "best": {
+    "price": 27.32,
+    "session": "post",
+    "time": "2026-12-05T00:59:15Z",
+    "age_min": 326.2
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 27.94,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ATI": {
+   "yahoo": "ATI",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "ATI Inc.",
+   "regular": {
+    "price": 202.29,
+    "time": "2026-12-04T21:01:07Z",
+    "prev_close": 201.75,
+    "change_pct": 0.268
+   },
+   "pre": null,
+   "post": {
+    "price": 202.29,
+    "time": "2026-12-04T22:20:30Z"
+   },
+   "best": {
+    "price": 202.29,
+    "session": "post",
+    "time": "2026-12-04T22:20:30Z",
+    "age_min": 484.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 202.29,
+    "session": "regular",
+    "time": "2026-12-04T21:01:07Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ATZ": {
+   "yahoo": "ATZ.TO",
+   "list": "watch",
+   "currency": "CAD",
+   "exchange": "Toronto",
+   "market_state": "CLOSED",
+   "name": "ARITZIA INC",
+   "regular": {
+    "price": 151.94,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 156.47,
+    "change_pct": -2.895
+   },
+   "pre": null,
+   "post": null,
+   "best": {
+    "price": 151.94,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "age_min": 565.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 151.94,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "AVAV": {
+   "yahoo": "AVAV",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "AeroVironment, Inc.",
+   "regular": {
+    "price": 104.06,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 108.66,
+    "change_pct": -4.233
+   },
+   "pre": null,
+   "post": {
+    "price": 102.12,
+    "time": "2026-12-05T00:56:30Z"
+   },
+   "best": {
+    "price": 102.12,
+    "session": "post",
+    "time": "2026-12-05T00:56:30Z",
+    "age_min": 328.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 104.06,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "AVGO": {
+   "yahoo": "AVGO",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Broadcom Inc.",
+   "regular": {
+    "price": 317.18,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 344.08,
+    "change_pct": -7.818
+   },
+   "pre": null,
+   "post": {
+    "price": 312.2,
+    "time": "2026-12-05T00:59:45Z"
+   },
+   "best": {
+    "price": 312.2,
+    "session": "post",
+    "time": "2026-12-05T00:59:45Z",
+    "age_min": 325.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 317.18,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "AXON": {
+   "yahoo": "AXON",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Axon Enterprise, Inc.",
+   "regular": {
+    "price": 367.14,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 360.56,
+    "change_pct": 1.825
+   },
+   "pre": null,
+   "post": {
+    "price": 363.06,
+    "time": "2026-12-05T00:43:28Z"
+   },
+   "best": {
+    "price": 363.06,
+    "session": "post",
+    "time": "2026-12-05T00:43:28Z",
+    "age_min": 341.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 367.14,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "AXTI": {
+   "yahoo": "AXTI",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "AXT Inc",
+   "regular": {
+    "price": 36.7,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 41.37,
+    "change_pct": -11.288
+   },
+   "pre": null,
+   "post": {
+    "price": 35.91,
+    "time": "2026-12-05T00:59:38Z"
+   },
+   "best": {
+    "price": 35.91,
+    "session": "post",
+    "time": "2026-12-05T00:59:38Z",
+    "age_min": 325.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 36.7,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "AZN": {
+   "yahoo": "AZN",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "AstraZeneca PLC",
+   "regular": {
+    "price": 189.13,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 186.27,
+    "change_pct": 1.535
+   },
+   "pre": null,
+   "post": {
+    "price": 189.13,
+    "time": "2026-12-04T21:11:42Z"
+   },
+   "best": {
+    "price": 189.13,
+    "session": "post",
+    "time": "2026-12-04T21:11:42Z",
+    "age_min": 553.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 189.13,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "BCE": {
+   "yahoo": "BCE",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "BCE, Inc.",
+   "regular": {
+    "price": 21.37,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 21.02,
+    "change_pct": 1.665
+   },
+   "pre": null,
+   "post": {
+    "price": 21.343264,
+    "time": "2026-12-04T22:12:29Z"
+   },
+   "best": {
+    "price": 21.343264,
+    "session": "post",
+    "time": "2026-12-04T22:12:29Z",
+    "age_min": 492.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 21.37,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "BE": {
+   "yahoo": "BE",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Bloom Energy Corporation",
+   "regular": {
+    "price": 215.51,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 227.18,
+    "change_pct": -5.137
+   },
+   "pre": null,
+   "post": {
+    "price": 209.3,
+    "time": "2026-12-05T00:59:52Z"
+   },
+   "best": {
+    "price": 209.3,
+    "session": "post",
+    "time": "2026-12-05T00:59:52Z",
+    "age_min": 325.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 215.51,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "BKNG": {
+   "yahoo": "BKNG",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Booking Holdings Inc. Common St",
+   "regular": {
+    "price": 150.5,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 147.92,
+    "change_pct": 1.744
+   },
+   "pre": null,
+   "post": {
+    "price": 149.3,
+    "time": "2026-12-05T00:48:28Z"
+   },
+   "best": {
+    "price": 149.3,
+    "session": "post",
+    "time": "2026-12-05T00:48:28Z",
+    "age_min": 336.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 150.5,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "BLOX": {
+   "yahoo": "BLOX",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NYSEArca",
+   "market_state": "CLOSED",
+   "name": "Nicholas Crypto Income ETF",
+   "regular": {
+    "price": 7.0,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 7.2945,
+    "change_pct": -4.037
+   },
+   "pre": null,
+   "post": {
+    "price": 6.82,
+    "time": "2026-12-05T00:59:48Z"
+   },
+   "best": {
+    "price": 6.82,
+    "session": "post",
+    "time": "2026-12-05T00:59:48Z",
+    "age_min": 325.6
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 7.0,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "BN": {
+   "yahoo": "BN",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Brookfield Corporation",
+   "regular": {
+    "price": 43.28,
+    "time": "2026-12-04T21:00:03Z",
+    "prev_close": 43.99,
+    "change_pct": -1.614
+   },
+   "pre": null,
+   "post": {
+    "price": 42.2809,
+    "time": "2026-12-05T00:26:18Z"
+   },
+   "best": {
+    "price": 42.2809,
+    "session": "post",
+    "time": "2026-12-05T00:26:18Z",
+    "age_min": 359.1
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 43.28,
+    "session": "regular",
+    "time": "2026-12-04T21:00:03Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "BRK.B": {
+   "yahoo": "BRK-B",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Berkshire Hathaway Inc. New",
+   "regular": {
+    "price": 581.95,
+    "time": "2026-12-04T21:00:35Z",
+    "prev_close": 574.46,
+    "change_pct": 1.304
+   },
+   "pre": null,
+   "post": {
+    "price": 583.06,
+    "time": "2026-12-05T00:59:17Z"
+   },
+   "best": {
+    "price": 583.06,
+    "session": "post",
+    "time": "2026-12-05T00:59:17Z",
+    "age_min": 326.1
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 581.95,
+    "session": "regular",
+    "time": "2026-12-04T21:00:35Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "BRO": {
+   "yahoo": "BRO",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Brown & Brown, Inc.",
+   "regular": {
+    "price": 75.26,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 75.61,
+    "change_pct": -0.463
+   },
+   "pre": null,
+   "post": {
+    "price": 74.75,
+    "time": "2026-12-05T00:14:05Z"
+   },
+   "best": {
+    "price": 74.75,
+    "session": "post",
+    "time": "2026-12-05T00:14:05Z",
+    "age_min": 371.3
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 75.26,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "BSV": {
+   "yahoo": "BSV",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NYSEArca",
+   "market_state": "CLOSED",
+   "name": "Vanguard Short-Term Bond ETF",
+   "regular": {
+    "price": 76.52,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 76.35,
+    "change_pct": 0.223
+   },
+   "pre": null,
+   "post": {
+    "price": 76.5342,
+    "time": "2026-12-05T00:18:53Z"
+   },
+   "best": {
+    "price": 76.5342,
+    "session": "post",
+    "time": "2026-12-05T00:18:53Z",
+    "age_min": 366.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 76.52,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "BTCI": {
+   "yahoo": "BTCI",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "Cboe US",
+   "market_state": "CLOSED",
+   "name": "NEOS Bitcoin High Income ETF",
+   "regular": {
+    "price": 19.22,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 20.64,
+    "change_pct": -6.88
+   },
+   "pre": null,
+   "post": {
+    "price": 17.7635,
+    "time": "2026-12-05T00:57:30Z"
+   },
+   "best": {
+    "price": 17.7635,
+    "session": "post",
+    "time": "2026-12-05T00:57:30Z",
+    "age_min": 327.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 19.22,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "C": {
+   "yahoo": "C",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Citigroup, Inc.",
+   "regular": {
+    "price": 116.59,
+    "time": "2026-12-04T21:00:54Z",
+    "prev_close": 117.62,
+    "change_pct": -0.876
+   },
+   "pre": null,
+   "post": {
+    "price": 116.11,
+    "time": "2026-12-05T00:57:34Z"
+   },
+   "best": {
+    "price": 116.11,
+    "session": "post",
+    "time": "2026-12-05T00:57:34Z",
+    "age_min": 327.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 116.59,
+    "session": "regular",
+    "time": "2026-12-04T21:00:54Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "CDNS": {
+   "yahoo": "CDNS",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Cadence Design Systems, Inc.",
+   "regular": {
+    "price": 292.62,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 306.2,
+    "change_pct": -4.435
+   },
+   "pre": null,
+   "post": {
+    "price": 290.3623,
+    "time": "2026-12-05T00:30:22Z"
+   },
+   "best": {
+    "price": 290.3623,
+    "session": "post",
+    "time": "2026-12-05T00:30:22Z",
+    "age_min": 355.0
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 292.62,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "CEG": {
+   "yahoo": "CEG",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Constellation Energy Corporatio",
+   "regular": {
+    "price": 248.05,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 263.5,
+    "change_pct": -5.863
+   },
+   "pre": null,
+   "post": {
+    "price": 248.0,
+    "time": "2026-12-05T00:59:21Z"
+   },
+   "best": {
+    "price": 248.0,
+    "session": "post",
+    "time": "2026-12-05T00:59:21Z",
+    "age_min": 326.1
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 248.05,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "CGNX": {
+   "yahoo": "CGNX",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Cognex Corporation",
+   "regular": {
+    "price": 49.99,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 51.63,
+    "change_pct": -3.176
+   },
+   "pre": null,
+   "post": {
+    "price": 49.3,
+    "time": "2026-12-05T00:28:41Z"
+   },
+   "best": {
+    "price": 49.3,
+    "session": "post",
+    "time": "2026-12-05T00:28:41Z",
+    "age_min": 356.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 49.99,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "CHPY": {
+   "yahoo": "CHPY",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSEArca",
+   "market_state": "CLOSED",
+   "name": "YieldMax Semiconductor Portfoli",
+   "regular": {
+    "price": 48.25,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 50.76,
+    "change_pct": -4.945
+   },
+   "pre": null,
+   "post": {
+    "price": 47.9,
+    "time": "2026-12-05T00:50:31Z"
+   },
+   "best": {
+    "price": 47.9,
+    "session": "post",
+    "time": "2026-12-05T00:50:31Z",
+    "age_min": 334.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 48.25,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "CLS": {
+   "yahoo": "CLS",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Celestica, Inc.",
+   "regular": {
+    "price": 205.1,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 230.19,
+    "change_pct": -10.9
+   },
+   "pre": null,
+   "post": {
+    "price": 201.8,
+    "time": "2026-12-05T00:59:33Z"
+   },
+   "best": {
+    "price": 201.8,
+    "session": "post",
+    "time": "2026-12-05T00:59:33Z",
+    "age_min": 325.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 205.1,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "COHR": {
+   "yahoo": "COHR",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Coherent Corp.",
+   "regular": {
+    "price": 244.3,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 270.04,
+    "change_pct": -9.532
+   },
+   "pre": null,
+   "post": {
+    "price": 236.03,
+    "time": "2026-12-05T00:59:26Z"
+   },
+   "best": {
+    "price": 236.03,
+    "session": "post",
+    "time": "2026-12-05T00:59:26Z",
+    "age_min": 326.0
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 244.3,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "COIN": {
+   "yahoo": "COIN",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Coinbase Global, Inc.",
+   "regular": {
+    "price": 91.32,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 97.38,
+    "change_pct": -6.223
+   },
+   "pre": null,
+   "post": {
+    "price": 88.51,
+    "time": "2026-12-05T00:59:58Z"
+   },
+   "best": {
+    "price": 88.51,
+    "session": "post",
+    "time": "2026-12-05T00:59:58Z",
+    "age_min": 325.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 91.32,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "COPX": {
+   "yahoo": "COPX",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSEArca",
+   "market_state": "CLOSED",
+   "name": "Global X Copper Miners ETF",
+   "regular": {
+    "price": 63.53,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 64.39,
+    "change_pct": -1.336
+   },
+   "pre": null,
+   "post": {
+    "price": 62.9043,
+    "time": "2026-12-05T00:59:43Z"
+   },
+   "best": {
+    "price": 62.9043,
+    "session": "post",
+    "time": "2026-12-05T00:59:43Z",
+    "age_min": 325.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 63.53,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "CPAY": {
+   "yahoo": "CPAY",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Corpay, Inc.",
+   "regular": {
+    "price": 465.63,
+    "time": "2026-12-04T21:00:03Z",
+    "prev_close": 463.55,
+    "change_pct": 0.449
+   },
+   "pre": null,
+   "post": {
+    "price": 465.63,
+    "time": "2026-12-04T22:05:00Z"
+   },
+   "best": {
+    "price": 465.63,
+    "session": "post",
+    "time": "2026-12-04T22:05:00Z",
+    "age_min": 500.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 465.63,
+    "session": "regular",
+    "time": "2026-12-04T21:00:03Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "CRCL": {
+   "yahoo": "CRCL",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Circle Internet Group, Inc.",
+   "regular": {
+    "price": 44.7,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 45.61,
+    "change_pct": -1.995
+   },
+   "pre": null,
+   "post": {
+    "price": 43.23,
+    "time": "2026-12-05T00:59:44Z"
+   },
+   "best": {
+    "price": 43.23,
+    "session": "post",
+    "time": "2026-12-05T00:59:44Z",
+    "age_min": 325.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 44.7,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "CRDO": {
+   "yahoo": "CRDO",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Credo Technology Group Holding ",
+   "regular": {
+    "price": 102.25,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 113.55,
+    "change_pct": -9.952
+   },
+   "pre": null,
+   "post": {
+    "price": 100.56,
+    "time": "2026-12-05T00:59:08Z"
+   },
+   "best": {
+    "price": 100.56,
+    "session": "post",
+    "time": "2026-12-05T00:59:08Z",
+    "age_min": 326.3
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 102.25,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "CRSP": {
+   "yahoo": "CRSP",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGM",
+   "market_state": "CLOSED",
+   "name": "CRISPR Therapeutics AG",
+   "regular": {
+    "price": 46.23,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 47.27,
+    "change_pct": -2.2
+   },
+   "pre": null,
+   "post": {
+    "price": 45.493,
+    "time": "2026-12-05T00:49:22Z"
+   },
+   "best": {
+    "price": 45.493,
+    "session": "post",
+    "time": "2026-12-05T00:49:22Z",
+    "age_min": 336.0
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 46.23,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "CRWD": {
+   "yahoo": "CRWD",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "CrowdStrike Holdings, Inc.",
+   "regular": {
+    "price": 267.31,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 271.62,
+    "change_pct": -1.587
+   },
+   "pre": null,
+   "post": {
+    "price": 263.25,
+    "time": "2026-12-05T00:59:22Z"
+   },
+   "best": {
+    "price": 263.25,
+    "session": "post",
+    "time": "2026-12-05T00:59:22Z",
+    "age_min": 326.0
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 267.31,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "DDOG": {
+   "yahoo": "DDOG",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Datadog, Inc.",
+   "regular": {
+    "price": 186.54,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 190.53,
+    "change_pct": -2.094
+   },
+   "pre": null,
+   "post": {
+    "price": 184.37,
+    "time": "2026-12-05T00:58:32Z"
+   },
+   "best": {
+    "price": 184.37,
+    "session": "post",
+    "time": "2026-12-05T00:58:32Z",
+    "age_min": 326.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 186.54,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "DKNG": {
+   "yahoo": "DKNG",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "DraftKings Inc.",
+   "regular": {
+    "price": 17.66,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 17.88,
+    "change_pct": -1.23
+   },
+   "pre": null,
+   "post": {
+    "price": 17.5323,
+    "time": "2026-12-05T00:17:31Z"
+   },
+   "best": {
+    "price": 17.5323,
+    "session": "post",
+    "time": "2026-12-05T00:17:31Z",
+    "age_min": 367.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 17.66,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "DLTR": {
+   "yahoo": "DLTR",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Dollar Tree, Inc.",
+   "regular": {
+    "price": 152.82,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 148.4,
+    "change_pct": 2.978
+   },
+   "pre": null,
+   "post": {
+    "price": 152.7975,
+    "time": "2026-12-05T00:54:33Z"
+   },
+   "best": {
+    "price": 152.7975,
+    "session": "post",
+    "time": "2026-12-05T00:54:33Z",
+    "age_min": 330.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 152.82,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "DOL.TO": {
+   "yahoo": "DOL.TO",
+   "list": "watch",
+   "currency": "CAD",
+   "exchange": "Toronto",
+   "market_state": "CLOSED",
+   "name": "DOLLARAMA INC",
+   "regular": {
+    "price": 224.24,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 222.34,
+    "change_pct": 0.855
+   },
+   "pre": null,
+   "post": null,
+   "best": {
+    "price": 224.24,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "age_min": 565.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 224.24,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "DOO": {
+   "yahoo": "DOO",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "BRP Inc.",
+   "regular": {
+    "price": 58.55,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 56.82,
+    "change_pct": 3.045
+   },
+   "pre": null,
+   "post": {
+    "price": 58.55,
+    "time": "2026-12-04T21:00:02Z"
+   },
+   "best": {
+    "price": 58.55,
+    "session": "post",
+    "time": "2026-12-04T21:00:02Z",
+    "age_min": 565.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 58.55,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "DRAM": {
+   "yahoo": "DRAM",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "Cboe US",
+   "market_state": "CLOSED",
+   "name": "Roundhill Memory ETF",
+   "regular": {
+    "price": 42.23,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 44.57,
+    "change_pct": -5.25
+   },
+   "pre": null,
+   "post": {
+    "price": 40.9916,
+    "time": "2026-12-05T00:59:57Z"
+   },
+   "best": {
+    "price": 40.9916,
+    "session": "post",
+    "time": "2026-12-05T00:59:57Z",
+    "age_min": 325.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 42.23,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ENB.TO": {
+   "yahoo": "ENB.TO",
+   "list": "watch",
+   "currency": "CAD",
+   "exchange": "Toronto",
+   "market_state": "CLOSED",
+   "name": "ENBRIDGE INC",
+   "regular": {
+    "price": 69.22,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 69.16,
+    "change_pct": 0.087
+   },
+   "pre": null,
+   "post": null,
+   "best": {
+    "price": 69.22,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "age_min": 565.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 69.22,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "EQIX": {
+   "yahoo": "EQIX",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Equinix, Inc.",
+   "regular": {
+    "price": 1014.52,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 1016.84,
+    "change_pct": -0.228
+   },
+   "pre": null,
+   "post": {
+    "price": 1013.94,
+    "time": "2026-12-04T21:35:32Z"
+   },
+   "best": {
+    "price": 1013.94,
+    "session": "post",
+    "time": "2026-12-04T21:35:32Z",
+    "age_min": 529.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 1014.52,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ERO": {
+   "yahoo": "ERO",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Ero Copper Corp.",
+   "regular": {
+    "price": 22.49,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 22.74,
+    "change_pct": -1.099
+   },
+   "pre": null,
+   "post": {
+    "price": 22.2623,
+    "time": "2026-12-05T00:30:11Z"
+   },
+   "best": {
+    "price": 22.2623,
+    "session": "post",
+    "time": "2026-12-05T00:30:11Z",
+    "age_min": 355.2
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 22.49,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "EWZ": {
+   "yahoo": "EWZ",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSEArca",
+   "market_state": "CLOSED",
+   "name": "iShares MSCI Brazil ETF",
+   "regular": {
+    "price": 31.15,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 31.36,
+    "change_pct": -0.67
+   },
+   "pre": null,
+   "post": {
+    "price": 31.0508,
+    "time": "2026-12-05T00:22:22Z"
+   },
+   "best": {
+    "price": 31.0508,
+    "session": "post",
+    "time": "2026-12-05T00:22:22Z",
+    "age_min": 363.0
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 31.15,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "FCX": {
+   "yahoo": "FCX",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Freeport-McMoRan, Inc.",
+   "regular": {
+    "price": 54.06,
+    "time": "2026-12-04T21:03:45Z",
+    "prev_close": 53.82,
+    "change_pct": 0.446
+   },
+   "pre": null,
+   "post": {
+    "price": 53.6201,
+    "time": "2026-12-05T00:59:22Z"
+   },
+   "best": {
+    "price": 53.6201,
+    "session": "post",
+    "time": "2026-12-05T00:59:22Z",
+    "age_min": 326.0
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 54.06,
+    "session": "regular",
+    "time": "2026-12-04T21:03:45Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "FEPI": {
+   "yahoo": "FEPI",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NasdaqGM",
+   "market_state": "CLOSED",
+   "name": "REX FANG & Innovation Equity Pr",
+   "regular": {
+    "price": 34.875,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 35.97,
+    "change_pct": -3.044
+   },
+   "pre": null,
+   "post": {
+    "price": 34.55,
+    "time": "2026-12-05T00:47:36Z"
+   },
+   "best": {
+    "price": 34.55,
+    "session": "post",
+    "time": "2026-12-05T00:47:36Z",
+    "age_min": 337.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 34.875,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "FSLR": {
+   "yahoo": "FSLR",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "First Solar, Inc.",
+   "regular": {
+    "price": 149.66,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 153.22,
+    "change_pct": -2.323
+   },
+   "pre": null,
+   "post": {
+    "price": 148.5,
+    "time": "2026-12-05T00:51:52Z"
+   },
+   "best": {
+    "price": 148.5,
+    "session": "post",
+    "time": "2026-12-05T00:51:52Z",
+    "age_min": 333.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 149.66,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "FTNT": {
+   "yahoo": "FTNT",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Fortinet, Inc.",
+   "regular": {
+    "price": 178.25,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 164.58,
+    "change_pct": 8.306
+   },
+   "pre": null,
+   "post": {
+    "price": 177.55,
+    "time": "2026-12-05T00:52:59Z"
+   },
+   "best": {
+    "price": 177.55,
+    "session": "post",
+    "time": "2026-12-05T00:52:59Z",
+    "age_min": 332.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 178.25,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "FWONK": {
+   "yahoo": "FWONK",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Liberty Media Corporation - Ser",
+   "regular": {
+    "price": 110.75,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 109.79,
+    "change_pct": 0.874
+   },
+   "pre": null,
+   "post": {
+    "price": 110.75,
+    "time": "2026-12-04T21:00:13Z"
+   },
+   "best": {
+    "price": 110.75,
+    "session": "post",
+    "time": "2026-12-04T21:00:13Z",
+    "age_min": 565.2
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 110.75,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "GD": {
+   "yahoo": "GD",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "General Dynamics Corporation",
+   "regular": {
+    "price": 377.11,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 374.17,
+    "change_pct": 0.786
+   },
+   "pre": null,
+   "post": {
+    "price": 377.1,
+    "time": "2026-12-05T00:58:40Z"
+   },
+   "best": {
+    "price": 377.1,
+    "session": "post",
+    "time": "2026-12-05T00:58:40Z",
+    "age_min": 326.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 377.11,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "GEV": {
+   "yahoo": "GEV",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "GE Vernova Inc.",
+   "regular": {
+    "price": 785.17,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 841.39,
+    "change_pct": -6.682
+   },
+   "pre": null,
+   "post": {
+    "price": 770.767,
+    "time": "2026-12-05T00:59:55Z"
+   },
+   "best": {
+    "price": 770.767,
+    "session": "post",
+    "time": "2026-12-05T00:59:55Z",
+    "age_min": 325.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 785.17,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "GIAX": {
+   "yahoo": "GIAX",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NYSEArca",
+   "market_state": "CLOSED",
+   "name": "Nicholas Global Equity and Inco",
+   "regular": {
+    "price": 12.61,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 13.0199,
+    "change_pct": -3.148
+   },
+   "pre": null,
+   "post": {
+    "price": 12.61,
+    "time": "2026-12-04T22:28:21Z"
+   },
+   "best": {
+    "price": 12.61,
+    "session": "post",
+    "time": "2026-12-04T22:28:21Z",
+    "age_min": 477.1
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 12.61,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "GLD": {
+   "yahoo": "GLD",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSEArca",
+   "market_state": "CLOSED",
+   "name": "SPDR Gold Shares",
+   "regular": {
+    "price": 346.91,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 342.82,
+    "change_pct": 1.193
+   },
+   "pre": null,
+   "post": {
+    "price": 347.5,
+    "time": "2026-12-05T00:59:43Z"
+   },
+   "best": {
+    "price": 347.5,
+    "session": "post",
+    "time": "2026-12-05T00:59:43Z",
+    "age_min": 325.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 346.91,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "GLNK": {
+   "yahoo": "GLNK",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSEArca",
+   "market_state": "CLOSED",
+   "name": "Grayscale Chainlink Trust ETF",
+   "regular": {
+    "price": 7.25,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 7.55,
+    "change_pct": -3.974
+   },
+   "pre": null,
+   "post": {
+    "price": 6.57,
+    "time": "2026-12-05T00:57:34Z"
+   },
+   "best": {
+    "price": 6.57,
+    "session": "post",
+    "time": "2026-12-05T00:57:34Z",
+    "age_min": 327.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 7.25,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "GMED": {
+   "yahoo": "GMED",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Globus Medical, Inc.",
+   "regular": {
+    "price": 75.3,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 73.43,
+    "change_pct": 2.547
+   },
+   "pre": null,
+   "post": {
+    "price": 75.3,
+    "time": "2026-12-04T21:07:32Z"
+   },
+   "best": {
+    "price": 75.3,
+    "session": "post",
+    "time": "2026-12-04T21:07:32Z",
+    "age_min": 557.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 75.3,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "GOOG": {
+   "yahoo": "GOOG",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Alphabet Inc.",
+   "regular": {
+    "price": 281.75,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 287.74,
+    "change_pct": -2.082
+   },
+   "pre": null,
+   "post": {
+    "price": 278.11,
+    "time": "2026-12-05T00:59:45Z"
+   },
+   "best": {
+    "price": 278.11,
+    "session": "post",
+    "time": "2026-12-05T00:59:45Z",
+    "age_min": 325.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 281.75,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "GOOS": {
+   "yahoo": "GOOS",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Canada Goose Holdings Inc. Subo",
+   "regular": {
+    "price": 7.76,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 7.85,
+    "change_pct": -1.146
+   },
+   "pre": null,
+   "post": {
+    "price": 7.9,
+    "time": "2026-12-04T23:25:21Z"
+   },
+   "best": {
+    "price": 7.9,
+    "session": "post",
+    "time": "2026-12-04T23:25:21Z",
+    "age_min": 420.1
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 7.76,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "GPIQ": {
+   "yahoo": "GPIQ",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGM",
+   "market_state": "CLOSED",
+   "name": "Goldman Sachs Nasdaq-100 Premiu",
+   "regular": {
+    "price": 50.89,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 52.07,
+    "change_pct": -2.266
+   },
+   "pre": null,
+   "post": {
+    "price": 50.45,
+    "time": "2026-12-05T00:38:30Z"
+   },
+   "best": {
+    "price": 50.45,
+    "session": "post",
+    "time": "2026-12-05T00:38:30Z",
+    "age_min": 346.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 50.89,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "GXO": {
+   "yahoo": "GXO",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "GXO Logistics, Inc.",
+   "regular": {
+    "price": 59.7,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 59.83,
+    "change_pct": -0.217
+   },
+   "pre": null,
+   "post": {
+    "price": 59.7,
+    "time": "2026-12-04T21:07:32Z"
+   },
+   "best": {
+    "price": 59.7,
+    "session": "post",
+    "time": "2026-12-04T21:07:32Z",
+    "age_min": 557.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 59.7,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "HII": {
+   "yahoo": "HII",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Huntington Ingalls Industries, ",
+   "regular": {
+    "price": 315.12,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 311.08,
+    "change_pct": 1.299
+   },
+   "pre": null,
+   "post": {
+    "price": 315.12,
+    "time": "2026-12-04T21:07:32Z"
+   },
+   "best": {
+    "price": 315.12,
+    "session": "post",
+    "time": "2026-12-04T21:07:32Z",
+    "age_min": 557.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 315.12,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "HIMS": {
+   "yahoo": "HIMS",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Hims & Hers Health, Inc.",
+   "regular": {
+    "price": 14.87,
+    "time": "2026-12-04T21:00:03Z",
+    "prev_close": 15.39,
+    "change_pct": -3.379
+   },
+   "pre": null,
+   "post": {
+    "price": 14.6,
+    "time": "2026-12-05T00:58:23Z"
+   },
+   "best": {
+    "price": 14.6,
+    "session": "post",
+    "time": "2026-12-05T00:58:23Z",
+    "age_min": 327.0
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 14.87,
+    "session": "regular",
+    "time": "2026-12-04T21:00:03Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "HON": {
+   "yahoo": "HON",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Honeywell International Inc.",
+   "regular": {
+    "price": 232.74,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 237.32,
+    "change_pct": -1.93
+   },
+   "pre": null,
+   "post": {
+    "price": 232.74,
+    "time": "2026-12-04T21:03:23Z"
+   },
+   "best": {
+    "price": 232.74,
+    "session": "post",
+    "time": "2026-12-04T21:03:23Z",
+    "age_min": 562.0
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 232.74,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "HOOD": {
+   "yahoo": "HOOD",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Robinhood Markets, Inc.",
+   "regular": {
+    "price": 69.06,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 73.2,
+    "change_pct": -5.656
+   },
+   "pre": null,
+   "post": {
+    "price": 67.5668,
+    "time": "2026-12-05T00:59:59Z"
+   },
+   "best": {
+    "price": 67.5668,
+    "session": "post",
+    "time": "2026-12-05T00:59:59Z",
+    "age_min": 325.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 69.06,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "HSY": {
+   "yahoo": "HSY",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "The Hershey Company",
+   "regular": {
+    "price": 178.56,
+    "time": "2026-12-04T21:00:03Z",
+    "prev_close": 176.96,
+    "change_pct": 0.904
+   },
+   "pre": null,
+   "post": {
+    "price": 178.56,
+    "time": "2026-12-04T22:05:00Z"
+   },
+   "best": {
+    "price": 178.56,
+    "session": "post",
+    "time": "2026-12-04T22:05:00Z",
+    "age_min": 500.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 178.56,
+    "session": "regular",
+    "time": "2026-12-04T21:00:03Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "HYFT": {
+   "yahoo": "HYFT",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqCM",
+   "market_state": "CLOSED",
+   "name": "MindWalk Holdings Corp.",
+   "regular": {
+    "price": 0.6449,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 0.7133,
+    "change_pct": -9.589
+   },
+   "pre": null,
+   "post": null,
+   "best": {
+    "price": 0.6449,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "age_min": 565.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 0.6449,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "HYLN": {
+   "yahoo": "HYLN",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE American",
+   "market_state": "CLOSED",
+   "name": "Hyliion Holdings Corp.",
+   "regular": {
+    "price": 2.33,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 2.55,
+    "change_pct": -8.627
+   },
+   "pre": null,
+   "post": {
+    "price": 2.32,
+    "time": "2026-12-05T00:59:25Z"
+   },
+   "best": {
+    "price": 2.32,
+    "session": "post",
+    "time": "2026-12-05T00:59:25Z",
+    "age_min": 326.0
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 2.33,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "INFQ": {
+   "yahoo": "INFQ",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Infleqtion, Inc.",
+   "regular": {
+    "price": 9.19,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 10.1,
+    "change_pct": -9.01
+   },
+   "pre": null,
+   "post": {
+    "price": 9.14,
+    "time": "2026-12-05T00:59:54Z"
+   },
+   "best": {
+    "price": 9.14,
+    "session": "post",
+    "time": "2026-12-05T00:59:54Z",
+    "age_min": 325.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 9.19,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "INTC": {
+   "yahoo": "INTC",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Intel Corporation",
+   "regular": {
+    "price": 58.51,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 63.06,
+    "change_pct": -7.215
+   },
+   "pre": null,
+   "post": {
+    "price": 57.05,
+    "time": "2026-12-05T00:59:58Z"
+   },
+   "best": {
+    "price": 57.05,
+    "session": "post",
+    "time": "2026-12-05T00:59:58Z",
+    "age_min": 325.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 58.51,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "INVZ": {
+   "yahoo": "INVZ",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NasdaqCM",
+   "market_state": "CLOSED",
+   "name": "Innoviz Technologies Ltd.",
+   "regular": {
+    "price": 2.81,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 3.386,
+    "change_pct": -17.011
+   },
+   "pre": null,
+   "post": {
+    "price": 3.0286,
+    "time": "2026-12-04T22:51:16Z"
+   },
+   "best": {
+    "price": 3.0286,
+    "session": "post",
+    "time": "2026-12-04T22:51:16Z",
+    "age_min": 454.1
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 2.81,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "IONQ": {
+   "yahoo": "IONQ",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "IonQ, Inc.",
+   "regular": {
+    "price": 30.99,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 34.64,
+    "change_pct": -10.537
+   },
+   "pre": null,
+   "post": {
+    "price": 31.63,
+    "time": "2026-12-05T00:59:52Z"
+   },
+   "best": {
+    "price": 31.63,
+    "session": "post",
+    "time": "2026-12-05T00:59:52Z",
+    "age_min": 325.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 30.99,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "IOT": {
+   "yahoo": "IOT",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Samsara Inc.",
+   "regular": {
+    "price": 43.02,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 41.82,
+    "change_pct": 2.869
+   },
+   "pre": null,
+   "post": {
+    "price": 42.9271,
+    "time": "2026-12-05T00:58:57Z"
+   },
+   "best": {
+    "price": 42.9271,
+    "session": "post",
+    "time": "2026-12-05T00:58:57Z",
+    "age_min": 326.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 43.02,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ISRG": {
+   "yahoo": "ISRG",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Intuitive Surgical, Inc.",
+   "regular": {
+    "price": 421.63,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 419.0,
+    "change_pct": 0.628
+   },
+   "pre": null,
+   "post": {
+    "price": 421.64,
+    "time": "2026-12-04T22:36:17Z"
+   },
+   "best": {
+    "price": 421.64,
+    "session": "post",
+    "time": "2026-12-04T22:36:17Z",
+    "age_min": 469.1
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 421.63,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "JNJ": {
+   "yahoo": "JNJ",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Johnson & Johnson",
+   "regular": {
+    "price": 268.29,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 264.38,
+    "change_pct": 1.479
+   },
+   "pre": null,
+   "post": {
+    "price": 268.15,
+    "time": "2026-12-05T00:41:16Z"
+   },
+   "best": {
+    "price": 268.15,
+    "session": "post",
+    "time": "2026-12-05T00:41:16Z",
+    "age_min": 344.1
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 268.29,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "KLAC": {
+   "yahoo": "KLAC",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "KLA Corporation",
+   "regular": {
+    "price": 145.65,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 154.29,
+    "change_pct": -5.6
+   },
+   "pre": null,
+   "post": {
+    "price": 143.11,
+    "time": "2026-12-05T00:58:55Z"
+   },
+   "best": {
+    "price": 143.11,
+    "session": "post",
+    "time": "2026-12-05T00:58:55Z",
+    "age_min": 326.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 145.65,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "KNF": {
+   "yahoo": "KNF",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Knife Riv Holding Co.",
+   "regular": {
+    "price": 53.5,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 53.58,
+    "change_pct": -0.149
+   },
+   "pre": null,
+   "post": {
+    "price": 53.5,
+    "time": "2026-12-04T22:05:00Z"
+   },
+   "best": {
+    "price": 53.5,
+    "session": "post",
+    "time": "2026-12-04T22:05:00Z",
+    "age_min": 500.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 53.5,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "KTOS": {
+   "yahoo": "KTOS",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Kratos Defense & Security Solut",
+   "regular": {
+    "price": 30.89,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 32.15,
+    "change_pct": -3.919
+   },
+   "pre": null,
+   "post": {
+    "price": 30.5857,
+    "time": "2026-12-05T00:19:23Z"
+   },
+   "best": {
+    "price": 30.5857,
+    "session": "post",
+    "time": "2026-12-05T00:19:23Z",
+    "age_min": 366.0
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 30.89,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "LCID": {
+   "yahoo": "LCID",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Lucid Group, Inc.",
+   "regular": {
+    "price": 2.75,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 2.82,
+    "change_pct": -2.482
+   },
+   "pre": null,
+   "post": {
+    "price": 2.72,
+    "time": "2026-12-05T00:58:02Z"
+   },
+   "best": {
+    "price": 2.72,
+    "session": "post",
+    "time": "2026-12-05T00:58:02Z",
+    "age_min": 327.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 2.75,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "LEN": {
+   "yahoo": "LEN",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Lennar Corporation",
+   "regular": {
+    "price": 79.67,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 78.92,
+    "change_pct": 0.95
+   },
+   "pre": null,
+   "post": {
+    "price": 79.3,
+    "time": "2026-12-05T00:49:15Z"
+   },
+   "best": {
+    "price": 79.3,
+    "session": "post",
+    "time": "2026-12-05T00:49:15Z",
+    "age_min": 336.2
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 79.67,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "LHX": {
+   "yahoo": "LHX",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "L3Harris Technologies, Inc.",
+   "regular": {
+    "price": 270.15,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 268.57,
+    "change_pct": 0.588
+   },
+   "pre": null,
+   "post": {
+    "price": 269.0,
+    "time": "2026-12-04T23:03:32Z"
+   },
+   "best": {
+    "price": 269.0,
+    "session": "post",
+    "time": "2026-12-04T23:03:32Z",
+    "age_min": 441.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 270.15,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "LI": {
+   "yahoo": "LI",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Li Auto Inc.",
+   "regular": {
+    "price": 11.44,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 11.73,
+    "change_pct": -2.472
+   },
+   "pre": null,
+   "post": {
+    "price": 11.37,
+    "time": "2026-12-05T00:39:34Z"
+   },
+   "best": {
+    "price": 11.37,
+    "session": "post",
+    "time": "2026-12-05T00:39:34Z",
+    "age_min": 345.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 11.44,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "LIT": {
+   "yahoo": "LIT",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSEArca",
+   "market_state": "CLOSED",
+   "name": "Global X Lithium & Battery Tech",
+   "regular": {
+    "price": 55.74,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 57.42,
+    "change_pct": -2.926
+   },
+   "pre": null,
+   "post": {
+    "price": 55.36,
+    "time": "2026-12-04T23:12:28Z"
+   },
+   "best": {
+    "price": 55.36,
+    "session": "post",
+    "time": "2026-12-04T23:12:28Z",
+    "age_min": 432.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 55.74,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "LITE": {
+   "yahoo": "LITE",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Lumentum Holdings Inc.",
+   "regular": {
+    "price": 577.87,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 612.64,
+    "change_pct": -5.675
+   },
+   "pre": null,
+   "post": {
+    "price": 561.0,
+    "time": "2026-12-05T00:59:33Z"
+   },
+   "best": {
+    "price": 561.0,
+    "session": "post",
+    "time": "2026-12-05T00:59:33Z",
+    "age_min": 325.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 577.87,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "LLY": {
+   "yahoo": "LLY",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Eli Lilly and Company",
+   "regular": {
+    "price": 1424.07,
+    "time": "2026-12-04T21:02:57Z",
+    "prev_close": 1390.95,
+    "change_pct": 2.381
+   },
+   "pre": null,
+   "post": {
+    "price": 1424.39,
+    "time": "2026-12-05T00:58:33Z"
+   },
+   "best": {
+    "price": 1424.39,
+    "session": "post",
+    "time": "2026-12-05T00:58:33Z",
+    "age_min": 326.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 1424.07,
+    "session": "regular",
+    "time": "2026-12-04T21:02:57Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "LMT": {
+   "yahoo": "LMT",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Lockheed Martin Corporation",
+   "regular": {
+    "price": 627.11,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 618.28,
+    "change_pct": 1.428
+   },
+   "pre": null,
+   "post": {
+    "price": 626.2,
+    "time": "2026-12-05T00:57:44Z"
+   },
+   "best": {
+    "price": 626.2,
+    "session": "post",
+    "time": "2026-12-05T00:57:44Z",
+    "age_min": 327.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 627.11,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "LRCX": {
+   "yahoo": "LRCX",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Lam Research Corporation",
+   "regular": {
+    "price": 196.5,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 210.94,
+    "change_pct": -6.846
+   },
+   "pre": null,
+   "post": {
+    "price": 192.99,
+    "time": "2026-12-05T00:59:40Z"
+   },
+   "best": {
+    "price": 192.99,
+    "session": "post",
+    "time": "2026-12-05T00:59:40Z",
+    "age_min": 325.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 196.5,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "LYFT": {
+   "yahoo": "LYFT",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Lyft, Inc.",
+   "regular": {
+    "price": 16.83,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 17.02,
+    "change_pct": -1.116
+   },
+   "pre": null,
+   "post": {
+    "price": 16.663,
+    "time": "2026-12-05T00:19:12Z"
+   },
+   "best": {
+    "price": 16.663,
+    "session": "post",
+    "time": "2026-12-05T00:19:12Z",
+    "age_min": 366.2
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 16.83,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "LYV": {
+   "yahoo": "LYV",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Live Nation Entertainment, Inc.",
+   "regular": {
+    "price": 191.65,
+    "time": "2026-12-04T21:01:20Z",
+    "prev_close": 189.4,
+    "change_pct": 1.188
+   },
+   "pre": null,
+   "post": {
+    "price": 191.65,
+    "time": "2026-12-04T21:32:07Z"
+   },
+   "best": {
+    "price": 191.65,
+    "session": "post",
+    "time": "2026-12-04T21:32:07Z",
+    "age_min": 533.3
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 191.65,
+    "session": "regular",
+    "time": "2026-12-04T21:01:20Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "MDB": {
+   "yahoo": "MDB",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGM",
+   "market_state": "CLOSED",
+   "name": "MongoDB, Inc.",
+   "regular": {
+    "price": 260.09,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 260.02,
+    "change_pct": 0.027
+   },
+   "pre": null,
+   "post": {
+    "price": 254.9274,
+    "time": "2026-12-05T00:59:50Z"
+   },
+   "best": {
+    "price": 254.9274,
+    "session": "post",
+    "time": "2026-12-05T00:59:50Z",
+    "age_min": 325.6
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 260.09,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "MDT": {
+   "yahoo": "MDT",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Medtronic plc.",
+   "regular": {
+    "price": 94.06,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 92.97,
+    "change_pct": 1.172
+   },
+   "pre": null,
+   "post": {
+    "price": 94.132,
+    "time": "2026-12-05T00:08:25Z"
+   },
+   "best": {
+    "price": 94.132,
+    "session": "post",
+    "time": "2026-12-05T00:08:25Z",
+    "age_min": 377.0
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 94.06,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "MELI": {
+   "yahoo": "MELI",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "MercadoLibre, Inc.",
+   "regular": {
+    "price": 1479.54,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 1496.49,
+    "change_pct": -1.133
+   },
+   "pre": null,
+   "post": {
+    "price": 1465.06,
+    "time": "2026-12-05T00:45:39Z"
+   },
+   "best": {
+    "price": 1465.06,
+    "session": "post",
+    "time": "2026-12-05T00:45:39Z",
+    "age_min": 339.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 1479.54,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "META": {
+   "yahoo": "META",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Meta Platforms, Inc.",
+   "regular": {
+    "price": 625.7,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 627.51,
+    "change_pct": -0.288
+   },
+   "pre": null,
+   "post": {
+    "price": 617.9,
+    "time": "2026-12-05T00:59:41Z"
+   },
+   "best": {
+    "price": 617.9,
+    "session": "post",
+    "time": "2026-12-05T00:59:41Z",
+    "age_min": 325.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 625.7,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "MOG.A": {
+   "yahoo": "MOG-A",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Moog Inc.",
+   "regular": {
+    "price": 343.91,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 352.28,
+    "change_pct": -2.376
+   },
+   "pre": null,
+   "post": {
+    "price": 343.91,
+    "time": "2026-12-04T21:09:00Z"
+   },
+   "best": {
+    "price": 343.91,
+    "session": "post",
+    "time": "2026-12-04T21:09:00Z",
+    "age_min": 556.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 343.91,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "MP": {
+   "yahoo": "MP",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "MP Materials Corp.",
+   "regular": {
+    "price": 39.66,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 41.82,
+    "change_pct": -5.165
+   },
+   "pre": null,
+   "post": {
+    "price": 39.06,
+    "time": "2026-12-05T00:54:38Z"
+   },
+   "best": {
+    "price": 39.06,
+    "session": "post",
+    "time": "2026-12-05T00:54:38Z",
+    "age_min": 330.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 39.66,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "MRNA": {
+   "yahoo": "MRNA",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Moderna, Inc.",
+   "regular": {
+    "price": 253.34,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 245.96,
+    "change_pct": 3.0
+   },
+   "pre": null,
+   "post": {
+    "price": 252.44,
+    "time": "2026-12-05T00:55:52Z"
+   },
+   "best": {
+    "price": 252.44,
+    "session": "post",
+    "time": "2026-12-05T00:55:52Z",
+    "age_min": 329.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 253.34,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "MRVL": {
+   "yahoo": "MRVL",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Marvell Technology, Inc.",
+   "regular": {
+    "price": 151.91,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 161.45,
+    "change_pct": -5.909
+   },
+   "pre": null,
+   "post": {
+    "price": 146.8,
+    "time": "2026-12-05T00:59:36Z"
+   },
+   "best": {
+    "price": 146.8,
+    "session": "post",
+    "time": "2026-12-05T00:59:36Z",
+    "age_min": 325.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 151.91,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "MSFT": {
+   "yahoo": "MSFT",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Microsoft Corporation",
+   "regular": {
+    "price": 450.0,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 467.11,
+    "change_pct": -3.663
+   },
+   "pre": null,
+   "post": {
+    "price": 446.4939,
+    "time": "2026-12-05T00:59:59Z"
+   },
+   "best": {
+    "price": 446.4939,
+    "session": "post",
+    "time": "2026-12-05T00:59:59Z",
+    "age_min": 325.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 450.0,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "MSTR": {
+   "yahoo": "MSTR",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Strategy Inc",
+   "regular": {
+    "price": 64.4,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 70.96,
+    "change_pct": -9.245
+   },
+   "pre": null,
+   "post": {
+    "price": 61.06,
+    "time": "2026-12-05T00:59:59Z"
+   },
+   "best": {
+    "price": 61.06,
+    "session": "post",
+    "time": "2026-12-05T00:59:59Z",
+    "age_min": 325.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 64.4,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "MU": {
+   "yahoo": "MU",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Micron Technology, Inc.",
+   "regular": {
+    "price": 727.08,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 761.1,
+    "change_pct": -4.47
+   },
+   "pre": null,
+   "post": {
+    "price": 710.1,
+    "time": "2026-12-05T00:59:59Z"
+   },
+   "best": {
+    "price": 710.1,
+    "session": "post",
+    "time": "2026-12-05T00:59:59Z",
+    "age_min": 325.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 727.08,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "NET": {
+   "yahoo": "NET",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Cloudflare, Inc.",
+   "regular": {
+    "price": 384.01,
+    "time": "2026-12-04T21:01:28Z",
+    "prev_close": 373.65,
+    "change_pct": 2.773
+   },
+   "pre": null,
+   "post": {
+    "price": 378.078,
+    "time": "2026-12-05T00:56:53Z"
+   },
+   "best": {
+    "price": 378.078,
+    "session": "post",
+    "time": "2026-12-05T00:56:53Z",
+    "age_min": 328.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 384.01,
+    "session": "regular",
+    "time": "2026-12-04T21:01:28Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "NFLX": {
+   "yahoo": "NFLX",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Netflix, Inc.",
+   "regular": {
+    "price": 57.98,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 59.78,
+    "change_pct": -3.011
+   },
+   "pre": null,
+   "post": {
+    "price": 57.7827,
+    "time": "2026-12-05T00:59:20Z"
+   },
+   "best": {
+    "price": 57.7827,
+    "session": "post",
+    "time": "2026-12-05T00:59:20Z",
+    "age_min": 326.1
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 57.98,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "NKE": {
+   "yahoo": "NKE",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Nike, Inc.",
+   "regular": {
+    "price": 34.74,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 36.07,
+    "change_pct": -3.687
+   },
+   "pre": null,
+   "post": {
+    "price": 34.58,
+    "time": "2026-12-05T00:59:29Z"
+   },
+   "best": {
+    "price": 34.58,
+    "session": "post",
+    "time": "2026-12-05T00:59:29Z",
+    "age_min": 325.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 34.74,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "NOC": {
+   "yahoo": "NOC",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Northrop Grumman Corporation",
+   "regular": {
+    "price": 586.8,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 585.63,
+    "change_pct": 0.2
+   },
+   "pre": null,
+   "post": {
+    "price": 576.89,
+    "time": "2026-12-05T00:42:32Z"
+   },
+   "best": {
+    "price": 576.89,
+    "session": "post",
+    "time": "2026-12-05T00:42:32Z",
+    "age_min": 342.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 586.8,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "NOVT": {
+   "yahoo": "NOVT",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Novanta Inc.",
+   "regular": {
+    "price": 124.515,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 127.92,
+    "change_pct": -2.662
+   },
+   "pre": null,
+   "post": {
+    "price": 124.515,
+    "time": "2026-12-04T21:00:08Z"
+   },
+   "best": {
+    "price": 124.515,
+    "session": "post",
+    "time": "2026-12-04T21:00:08Z",
+    "age_min": 565.3
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 124.515,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "NOW": {
+   "yahoo": "NOW",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "ServiceNow, Inc.",
+   "regular": {
+    "price": 84.46,
+    "time": "2026-12-04T21:00:03Z",
+    "prev_close": 87.75,
+    "change_pct": -3.749
+   },
+   "pre": null,
+   "post": {
+    "price": 83.3736,
+    "time": "2026-12-05T00:59:19Z"
+   },
+   "best": {
+    "price": 83.3736,
+    "session": "post",
+    "time": "2026-12-05T00:59:19Z",
+    "age_min": 326.1
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 84.46,
+    "session": "regular",
+    "time": "2026-12-04T21:00:03Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "NRG": {
+   "yahoo": "NRG",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "NRG Energy, Inc.",
+   "regular": {
+    "price": 99.39,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 102.9,
+    "change_pct": -3.411
+   },
+   "pre": null,
+   "post": {
+    "price": 97.95,
+    "time": "2026-12-04T22:22:51Z"
+   },
+   "best": {
+    "price": 97.95,
+    "session": "post",
+    "time": "2026-12-04T22:22:51Z",
+    "age_min": 482.6
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 99.39,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "NUKZ": {
+   "yahoo": "NUKZ",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSEArca",
+   "market_state": "CLOSED",
+   "name": "Range Nuclear Renaissance Index",
+   "regular": {
+    "price": 55.26,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 56.71,
+    "change_pct": -2.557
+   },
+   "pre": null,
+   "post": null,
+   "best": {
+    "price": 55.26,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "age_min": 565.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 55.26,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "NVDA": {
+   "yahoo": "NVDA",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "NVIDIA Corporation",
+   "regular": {
+    "price": 138.81,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 150.57,
+    "change_pct": -7.81
+   },
+   "pre": null,
+   "post": {
+    "price": 133.63,
+    "time": "2026-12-05T00:59:59Z"
+   },
+   "best": {
+    "price": 133.63,
+    "session": "post",
+    "time": "2026-12-05T00:59:59Z",
+    "age_min": 325.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 138.81,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "NVO": {
+   "yahoo": "NVO",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Novo Nordisk A/S",
+   "regular": {
+    "price": 41.23,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 41.58,
+    "change_pct": -0.842
+   },
+   "pre": null,
+   "post": {
+    "price": 41.2898,
+    "time": "2026-12-05T00:54:50Z"
+   },
+   "best": {
+    "price": 41.2898,
+    "session": "post",
+    "time": "2026-12-05T00:54:50Z",
+    "age_min": 330.6
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 41.23,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "NVT": {
+   "yahoo": "NVT",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "nVent Electric plc",
+   "regular": {
+    "price": 112.09,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 118.15,
+    "change_pct": -5.129
+   },
+   "pre": null,
+   "post": {
+    "price": 113.0,
+    "time": "2026-12-05T00:53:08Z"
+   },
+   "best": {
+    "price": 113.0,
+    "session": "post",
+    "time": "2026-12-05T00:53:08Z",
+    "age_min": 332.3
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 112.09,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "NVTS": {
+   "yahoo": "NVTS",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGM",
+   "market_state": "CLOSED",
+   "name": "Navitas Semiconductor Corporati",
+   "regular": {
+    "price": 8.09,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 8.74,
+    "change_pct": -7.437
+   },
+   "pre": null,
+   "post": {
+    "price": 7.9239,
+    "time": "2026-12-05T00:59:25Z"
+   },
+   "best": {
+    "price": 7.9239,
+    "session": "post",
+    "time": "2026-12-05T00:59:25Z",
+    "age_min": 326.0
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 8.09,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "OKLO": {
+   "yahoo": "OKLO",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Oklo Inc.",
+   "regular": {
+    "price": 19.76,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 22.72,
+    "change_pct": -13.028
+   },
+   "pre": null,
+   "post": {
+    "price": 19.56,
+    "time": "2026-12-05T00:59:52Z"
+   },
+   "best": {
+    "price": 19.56,
+    "session": "post",
+    "time": "2026-12-05T00:59:52Z",
+    "age_min": 325.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 19.76,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ONDS": {
+   "yahoo": "ONDS",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NasdaqCM",
+   "market_state": "CLOSED",
+   "name": "Ondas Inc",
+   "regular": {
+    "price": 4.34,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 4.45,
+    "change_pct": -2.472
+   },
+   "pre": null,
+   "post": {
+    "price": 4.21,
+    "time": "2026-12-05T00:58:44Z"
+   },
+   "best": {
+    "price": 4.21,
+    "session": "post",
+    "time": "2026-12-05T00:58:44Z",
+    "age_min": 326.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 4.34,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ONTO": {
+   "yahoo": "ONTO",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Onto Innovation Inc.",
+   "regular": {
+    "price": 188.83,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 203.13,
+    "change_pct": -7.04
+   },
+   "pre": null,
+   "post": {
+    "price": 186.0,
+    "time": "2026-12-04T23:11:31Z"
+   },
+   "best": {
+    "price": 186.0,
+    "session": "post",
+    "time": "2026-12-04T23:11:31Z",
+    "age_min": 433.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 188.83,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "OPEN": {
+   "yahoo": "OPEN",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Opendoor Technologies Inc",
+   "regular": {
+    "price": 1.11,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 1.17,
+    "change_pct": -5.128
+   },
+   "pre": null,
+   "post": {
+    "price": 1.1016,
+    "time": "2026-12-05T00:59:51Z"
+   },
+   "best": {
+    "price": 1.1016,
+    "session": "post",
+    "time": "2026-12-05T00:59:51Z",
+    "age_min": 325.6
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 1.11,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ORCL": {
+   "yahoo": "ORCL",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Oracle Corporation",
+   "regular": {
+    "price": 97.52,
+    "time": "2026-12-04T21:03:14Z",
+    "prev_close": 107.69,
+    "change_pct": -9.444
+   },
+   "pre": null,
+   "post": {
+    "price": 96.2623,
+    "time": "2026-12-05T00:59:53Z"
+   },
+   "best": {
+    "price": 96.2623,
+    "session": "post",
+    "time": "2026-12-05T00:59:53Z",
+    "age_min": 325.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 97.52,
+    "session": "regular",
+    "time": "2026-12-04T21:03:14Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "OSCR": {
+   "yahoo": "OSCR",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Oscar Health, Inc.",
+   "regular": {
+    "price": 25.69,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 25.64,
+    "change_pct": 0.195
+   },
+   "pre": null,
+   "post": {
+    "price": 25.1124,
+    "time": "2026-12-05T00:31:00Z"
+   },
+   "best": {
+    "price": 25.1124,
+    "session": "post",
+    "time": "2026-12-05T00:31:00Z",
+    "age_min": 354.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 25.69,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "OSS": {
+   "yahoo": "OSS",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqCM",
+   "market_state": "CLOSED",
+   "name": "One Stop Systems, Inc.",
+   "regular": {
+    "price": 5.01,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 5.54,
+    "change_pct": -9.567
+   },
+   "pre": null,
+   "post": {
+    "price": 4.98,
+    "time": "2026-12-05T00:19:13Z"
+   },
+   "best": {
+    "price": 4.98,
+    "session": "post",
+    "time": "2026-12-05T00:19:13Z",
+    "age_min": 366.2
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 5.01,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "OUST": {
+   "yahoo": "OUST",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Ouster, Inc.",
+   "regular": {
+    "price": 31.49,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 34.11,
+    "change_pct": -7.681
+   },
+   "pre": null,
+   "post": {
+    "price": 30.99,
+    "time": "2026-12-05T00:54:59Z"
+   },
+   "best": {
+    "price": 30.99,
+    "session": "post",
+    "time": "2026-12-05T00:54:59Z",
+    "age_min": 330.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 31.49,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "OVL": {
+   "yahoo": "OVL",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "Cboe US",
+   "market_state": "CLOSED",
+   "name": "Overlay Shares Large Cap Equity",
+   "regular": {
+    "price": 52.1,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 53.09,
+    "change_pct": -1.865
+   },
+   "pre": null,
+   "post": {
+    "price": 53.15,
+    "time": "2026-12-04T21:16:42Z"
+   },
+   "best": {
+    "price": 53.15,
+    "session": "post",
+    "time": "2026-12-04T21:16:42Z",
+    "age_min": 548.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 52.1,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "PANW": {
+   "yahoo": "PANW",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Palo Alto Networks, Inc.",
+   "regular": {
+    "price": 466.61,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 461.91,
+    "change_pct": 1.018
+   },
+   "pre": null,
+   "post": {
+    "price": 465.94,
+    "time": "2026-12-05T00:59:31Z"
+   },
+   "best": {
+    "price": 465.94,
+    "session": "post",
+    "time": "2026-12-05T00:59:31Z",
+    "age_min": 325.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 466.61,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "PENG": {
+   "yahoo": "PENG",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Penguin Solutions, Inc.",
+   "regular": {
+    "price": 43.8,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 46.39,
+    "change_pct": -5.583
+   },
+   "pre": null,
+   "post": {
+    "price": 42.38,
+    "time": "2026-12-05T00:59:58Z"
+   },
+   "best": {
+    "price": 42.38,
+    "session": "post",
+    "time": "2026-12-05T00:59:58Z",
+    "age_min": 325.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 43.8,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "PFE": {
+   "yahoo": "PFE",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Pfizer, Inc.",
+   "regular": {
+    "price": 28.86,
+    "time": "2026-12-04T21:01:38Z",
+    "prev_close": 28.32,
+    "change_pct": 1.907
+   },
+   "pre": null,
+   "post": {
+    "price": 28.8685,
+    "time": "2026-12-05T00:57:39Z"
+   },
+   "best": {
+    "price": 28.8685,
+    "session": "post",
+    "time": "2026-12-05T00:57:39Z",
+    "age_min": 327.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 28.86,
+    "session": "regular",
+    "time": "2026-12-04T21:01:38Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "PL": {
+   "yahoo": "PL",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Planet Labs PBC",
+   "regular": {
+    "price": 11.31,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 12.19,
+    "change_pct": -7.219
+   },
+   "pre": null,
+   "post": {
+    "price": 11.3,
+    "time": "2026-12-05T00:57:34Z"
+   },
+   "best": {
+    "price": 11.3,
+    "session": "post",
+    "time": "2026-12-05T00:57:34Z",
+    "age_min": 327.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 11.31,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "PLTR": {
+   "yahoo": "PLTR",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Palantir Technologies Inc.",
+   "regular": {
+    "price": 177.92,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 181.77,
+    "change_pct": -2.118
+   },
+   "pre": null,
+   "post": {
+    "price": 174.55,
+    "time": "2026-12-05T00:59:15Z"
+   },
+   "best": {
+    "price": 174.55,
+    "session": "post",
+    "time": "2026-12-05T00:59:15Z",
+    "age_min": 326.2
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 177.92,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "POWI": {
+   "yahoo": "POWI",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Power Integrations, Inc.",
+   "regular": {
+    "price": 42.96,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 44.76,
+    "change_pct": -4.021
+   },
+   "pre": null,
+   "post": {
+    "price": 42.96,
+    "time": "2026-12-04T21:00:13Z"
+   },
+   "best": {
+    "price": 42.96,
+    "session": "post",
+    "time": "2026-12-04T21:00:13Z",
+    "age_min": 565.2
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 42.96,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "PRCT": {
+   "yahoo": "PRCT",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGM",
+   "market_state": "CLOSED",
+   "name": "PROCEPT BioRobotics Corporation",
+   "regular": {
+    "price": 27.64,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 28.92,
+    "change_pct": -4.426
+   },
+   "pre": null,
+   "post": {
+    "price": 27.64,
+    "time": "2026-12-04T21:00:07Z"
+   },
+   "best": {
+    "price": 27.64,
+    "session": "post",
+    "time": "2026-12-04T21:00:07Z",
+    "age_min": 565.3
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 27.64,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "QBTS": {
+   "yahoo": "QBTS",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "D-Wave Quantum Inc.",
+   "regular": {
+    "price": 9.51,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 10.64,
+    "change_pct": -10.62
+   },
+   "pre": null,
+   "post": {
+    "price": 9.57,
+    "time": "2026-12-05T00:59:52Z"
+   },
+   "best": {
+    "price": 9.57,
+    "session": "post",
+    "time": "2026-12-05T00:59:52Z",
+    "age_min": 325.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 9.51,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "QCOM": {
+   "yahoo": "QCOM",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "QUALCOMM Incorporated",
+   "regular": {
+    "price": 161.97,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 169.03,
+    "change_pct": -4.177
+   },
+   "pre": null,
+   "post": {
+    "price": 160.4001,
+    "time": "2026-12-05T00:59:01Z"
+   },
+   "best": {
+    "price": 160.4001,
+    "session": "post",
+    "time": "2026-12-05T00:59:01Z",
+    "age_min": 326.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 161.97,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "QNT": {
+   "yahoo": "QNT",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGM",
+   "market_state": "CLOSED",
+   "name": "Quantinuum Inc.",
+   "regular": {
+    "price": 51.52,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 56.15,
+    "change_pct": -8.246
+   },
+   "pre": null,
+   "post": {
+    "price": 54.1692,
+    "time": "2026-12-05T00:56:00Z"
+   },
+   "best": {
+    "price": 54.1692,
+    "session": "post",
+    "time": "2026-12-05T00:56:00Z",
+    "age_min": 329.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 51.52,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "QQQ": {
+   "yahoo": "QQQ",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGM",
+   "market_state": "CLOSED",
+   "name": "Invesco QQQ Trust, Series 1",
+   "regular": {
+    "price": 654.41,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 672.16,
+    "change_pct": -2.641
+   },
+   "pre": null,
+   "post": {
+    "price": 647.61,
+    "time": "2026-12-05T00:59:59Z"
+   },
+   "best": {
+    "price": 647.61,
+    "session": "post",
+    "time": "2026-12-05T00:59:59Z",
+    "age_min": 325.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 654.41,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "QQQI": {
+   "yahoo": "QQQI",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGM",
+   "market_state": "CLOSED",
+   "name": "NEOS Nasdaq 100 High Income ETF",
+   "regular": {
+    "price": 49.0,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 50.1,
+    "change_pct": -2.196
+   },
+   "pre": null,
+   "post": {
+    "price": 48.5794,
+    "time": "2026-12-05T00:57:41Z"
+   },
+   "best": {
+    "price": 48.5794,
+    "session": "post",
+    "time": "2026-12-05T00:57:41Z",
+    "age_min": 327.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 49.0,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "QS": {
+   "yahoo": "QS",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "QuantumScape Corporation",
+   "regular": {
+    "price": 3.2,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 3.47,
+    "change_pct": -7.781
+   },
+   "pre": null,
+   "post": {
+    "price": 3.1598,
+    "time": "2026-12-05T00:50:35Z"
+   },
+   "best": {
+    "price": 3.1598,
+    "session": "post",
+    "time": "2026-12-05T00:50:35Z",
+    "age_min": 334.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 3.2,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "RACE": {
+   "yahoo": "RACE",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Ferrari N.V.",
+   "regular": {
+    "price": 405.22,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 400.15,
+    "change_pct": 1.267
+   },
+   "pre": null,
+   "post": {
+    "price": 405.22,
+    "time": "2026-12-04T22:17:45Z"
+   },
+   "best": {
+    "price": 405.22,
+    "session": "post",
+    "time": "2026-12-04T22:17:45Z",
+    "age_min": 487.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 405.22,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "RBRK": {
+   "yahoo": "RBRK",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Rubrik, Inc.",
+   "regular": {
+    "price": 122.65,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 118.74,
+    "change_pct": 3.293
+   },
+   "pre": null,
+   "post": {
+    "price": 119.556,
+    "time": "2026-12-05T00:32:45Z"
+   },
+   "best": {
+    "price": 119.556,
+    "session": "post",
+    "time": "2026-12-05T00:32:45Z",
+    "age_min": 352.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 122.65,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "RCAT": {
+   "yahoo": "RCAT",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqCM",
+   "market_state": "CLOSED",
+   "name": "Red Cat Holdings, Inc.",
+   "regular": {
+    "price": 2.36,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 2.56,
+    "change_pct": -7.812
+   },
+   "pre": null,
+   "post": {
+    "price": 2.37,
+    "time": "2026-12-05T00:59:39Z"
+   },
+   "best": {
+    "price": 2.37,
+    "session": "post",
+    "time": "2026-12-05T00:59:39Z",
+    "age_min": 325.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 2.36,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "RCL": {
+   "yahoo": "RCL",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Royal Caribbean Cruises Ltd.",
+   "regular": {
+    "price": 329.62,
+    "time": "2026-12-04T21:01:51Z",
+    "prev_close": 333.1,
+    "change_pct": -1.045
+   },
+   "pre": null,
+   "post": {
+    "price": 329.0,
+    "time": "2026-12-04T23:04:02Z"
+   },
+   "best": {
+    "price": 329.0,
+    "session": "post",
+    "time": "2026-12-04T23:04:02Z",
+    "age_min": 441.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 329.62,
+    "session": "regular",
+    "time": "2026-12-04T21:01:51Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "RDDT": {
+   "yahoo": "RDDT",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Reddit, Inc.",
+   "regular": {
+    "price": 97.39,
+    "time": "2026-12-04T21:01:34Z",
+    "prev_close": 97.57,
+    "change_pct": -0.184
+   },
+   "pre": null,
+   "post": {
+    "price": 95.8,
+    "time": "2026-12-05T00:20:54Z"
+   },
+   "best": {
+    "price": 95.8,
+    "session": "post",
+    "time": "2026-12-05T00:20:54Z",
+    "age_min": 364.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 97.39,
+    "session": "regular",
+    "time": "2026-12-04T21:01:34Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "RGTI": {
+   "yahoo": "RGTI",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqCM",
+   "market_state": "CLOSED",
+   "name": "Rigetti Computing, Inc.",
+   "regular": {
+    "price": 10.675,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 12.03,
+    "change_pct": -11.264
+   },
+   "pre": null,
+   "post": {
+    "price": 10.84,
+    "time": "2026-12-05T00:59:55Z"
+   },
+   "best": {
+    "price": 10.84,
+    "session": "post",
+    "time": "2026-12-05T00:59:55Z",
+    "age_min": 325.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 10.675,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "RIG": {
+   "yahoo": "RIG",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Transocean Ltd (Switzerland)",
+   "regular": {
+    "price": 4.84,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 4.89,
+    "change_pct": -1.022
+   },
+   "pre": null,
+   "post": {
+    "price": 4.8651,
+    "time": "2026-12-05T00:57:09Z"
+   },
+   "best": {
+    "price": 4.8651,
+    "session": "post",
+    "time": "2026-12-05T00:57:09Z",
+    "age_min": 328.3
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 4.84,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "RKLB": {
+   "yahoo": "RKLB",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Rocket Lab Corporation",
+   "regular": {
+    "price": 55.93,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 60.13,
+    "change_pct": -6.985
+   },
+   "pre": null,
+   "post": {
+    "price": 54.9813,
+    "time": "2026-12-05T00:58:32Z"
+   },
+   "best": {
+    "price": 54.9813,
+    "session": "post",
+    "time": "2026-12-05T00:58:32Z",
+    "age_min": 326.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 55.93,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ROK": {
+   "yahoo": "ROK",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Rockwell Automation, Inc.",
+   "regular": {
+    "price": 402.62,
+    "time": "2026-12-04T21:01:37Z",
+    "prev_close": 406.93,
+    "change_pct": -1.059
+   },
+   "pre": null,
+   "post": {
+    "price": 402.62,
+    "time": "2026-12-04T21:48:32Z"
+   },
+   "best": {
+    "price": 402.62,
+    "session": "post",
+    "time": "2026-12-04T21:48:32Z",
+    "age_min": 516.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 402.62,
+    "session": "regular",
+    "time": "2026-12-04T21:01:37Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "RTX": {
+   "yahoo": "RTX",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "RTX Corporation",
+   "regular": {
+    "price": 206.26,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 205.49,
+    "change_pct": 0.375
+   },
+   "pre": null,
+   "post": {
+    "price": 206.26,
+    "time": "2026-12-04T22:44:55Z"
+   },
+   "best": {
+    "price": 206.26,
+    "session": "post",
+    "time": "2026-12-04T22:44:55Z",
+    "age_min": 460.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 206.26,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SATL": {
+   "yahoo": "SATL",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqCM",
+   "market_state": "CLOSED",
+   "name": "Satellogic Inc.",
+   "regular": {
+    "price": 2.425,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 2.72,
+    "change_pct": -10.846
+   },
+   "pre": null,
+   "post": {
+    "price": 2.43,
+    "time": "2026-12-05T00:33:30Z"
+   },
+   "best": {
+    "price": 2.43,
+    "session": "post",
+    "time": "2026-12-05T00:33:30Z",
+    "age_min": 351.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 2.425,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SBET": {
+   "yahoo": "SBET",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqCM",
+   "market_state": "CLOSED",
+   "name": "SharpLink, Inc.",
+   "regular": {
+    "price": 4.36,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 4.59,
+    "change_pct": -5.011
+   },
+   "pre": null,
+   "post": {
+    "price": 4.22,
+    "time": "2026-12-05T00:59:44Z"
+   },
+   "best": {
+    "price": 4.22,
+    "session": "post",
+    "time": "2026-12-05T00:59:44Z",
+    "age_min": 325.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 4.36,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SCHD": {
+   "yahoo": "SCHD",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSEArca",
+   "market_state": "CLOSED",
+   "name": "Schwab US Dividend Equity ETF",
+   "regular": {
+    "price": 35.71,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 35.59,
+    "change_pct": 0.337
+   },
+   "pre": null,
+   "post": {
+    "price": 35.73,
+    "time": "2026-12-05T00:59:45Z"
+   },
+   "best": {
+    "price": 35.73,
+    "session": "post",
+    "time": "2026-12-05T00:59:45Z",
+    "age_min": 325.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 35.71,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SHOP.TO": {
+   "yahoo": "SHOP.TO",
+   "list": "watch",
+   "currency": "CAD",
+   "exchange": "Toronto",
+   "market_state": "CLOSED",
+   "name": "SHOPIFY INC",
+   "regular": {
+    "price": 201.59,
+    "time": "2026-12-04T20:59:59Z",
+    "prev_close": 201.0,
+    "change_pct": 0.294
+   },
+   "pre": null,
+   "post": null,
+   "best": {
+    "price": 201.59,
+    "session": "regular",
+    "time": "2026-12-04T20:59:59Z",
+    "age_min": 565.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 201.59,
+    "session": "regular",
+    "time": "2026-12-04T20:59:59Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SIDU": {
+   "yahoo": "SIDU",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NasdaqCM",
+   "market_state": "CLOSED",
+   "name": "Sidus Space, Inc.",
+   "regular": {
+    "price": 1.16,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 1.23,
+    "change_pct": -5.691
+   },
+   "pre": null,
+   "post": {
+    "price": 1.1411,
+    "time": "2026-12-05T00:55:10Z"
+   },
+   "best": {
+    "price": 1.1411,
+    "session": "post",
+    "time": "2026-12-05T00:55:10Z",
+    "age_min": 330.2
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 1.16,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SMR": {
+   "yahoo": "SMR",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "NuScale Power Corporation",
+   "regular": {
+    "price": 3.56,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 3.91,
+    "change_pct": -8.951
+   },
+   "pre": null,
+   "post": {
+    "price": 3.48,
+    "time": "2026-12-05T00:59:54Z"
+   },
+   "best": {
+    "price": 3.48,
+    "session": "post",
+    "time": "2026-12-05T00:59:54Z",
+    "age_min": 325.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 3.56,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SNAP": {
+   "yahoo": "SNAP",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Snap Inc.",
+   "regular": {
+    "price": 5.37,
+    "time": "2026-12-04T21:01:18Z",
+    "prev_close": 5.61,
+    "change_pct": -4.278
+   },
+   "pre": null,
+   "post": {
+    "price": 5.31,
+    "time": "2026-12-05T00:55:13Z"
+   },
+   "best": {
+    "price": 5.31,
+    "session": "post",
+    "time": "2026-12-05T00:55:13Z",
+    "age_min": 330.2
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 5.37,
+    "session": "regular",
+    "time": "2026-12-04T21:01:18Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SNDK": {
+   "yahoo": "SNDK",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Sandisk Corporation",
+   "regular": {
+    "price": 102.46,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 101.12,
+    "change_pct": 1.325
+   },
+   "pre": null,
+   "post": {
+    "price": 98.35,
+    "time": "2026-12-05T00:59:59Z"
+   },
+   "best": {
+    "price": 98.35,
+    "session": "post",
+    "time": "2026-12-05T00:59:59Z",
+    "age_min": 325.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 102.46,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SNOW": {
+   "yahoo": "SNOW",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Snowflake Inc.",
+   "regular": {
+    "price": 293.19,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 283.61,
+    "change_pct": 3.378
+   },
+   "pre": null,
+   "post": {
+    "price": 287.81,
+    "time": "2026-12-05T00:59:59Z"
+   },
+   "best": {
+    "price": 287.81,
+    "session": "post",
+    "time": "2026-12-05T00:59:59Z",
+    "age_min": 325.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 293.19,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SNPS": {
+   "yahoo": "SNPS",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Synopsys, Inc.",
+   "regular": {
+    "price": 406.45,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 425.95,
+    "change_pct": -4.578
+   },
+   "pre": null,
+   "post": {
+    "price": 405.8898,
+    "time": "2026-12-05T00:59:22Z"
+   },
+   "best": {
+    "price": 405.8898,
+    "session": "post",
+    "time": "2026-12-05T00:59:22Z",
+    "age_min": 326.0
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 406.45,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SOFI": {
+   "yahoo": "SOFI",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "SoFi Technologies, Inc.",
+   "regular": {
+    "price": 12.94,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 13.48,
+    "change_pct": -4.006
+   },
+   "pre": null,
+   "post": {
+    "price": 12.74,
+    "time": "2026-12-05T00:59:54Z"
+   },
+   "best": {
+    "price": 12.74,
+    "session": "post",
+    "time": "2026-12-05T00:59:54Z",
+    "age_min": 325.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 12.94,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SOLQ.U": {
+   "yahoo": "SOLQ-U.TO",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "Toronto",
+   "market_state": "CLOSED",
+   "name": "3IQ SOLANA STAKING ETF USD",
+   "regular": {
+    "price": 5.05,
+    "time": "2026-12-04T20:49:33Z",
+    "prev_close": 5.62,
+    "change_pct": -10.142
+   },
+   "pre": null,
+   "post": null,
+   "best": {
+    "price": 5.05,
+    "session": "regular",
+    "time": "2026-12-04T20:49:33Z",
+    "age_min": 575.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 5.05,
+    "session": "regular",
+    "time": "2026-12-04T20:49:33Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SONY": {
+   "yahoo": "SONY",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Sony Group Corporation",
+   "regular": {
+    "price": 26.27,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 26.42,
+    "change_pct": -0.568
+   },
+   "pre": null,
+   "post": {
+    "price": 26.23,
+    "time": "2026-12-05T00:38:29Z"
+   },
+   "best": {
+    "price": 26.23,
+    "session": "post",
+    "time": "2026-12-05T00:38:29Z",
+    "age_min": 346.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 26.27,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SOUN": {
+   "yahoo": "SOUN",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NasdaqGM",
+   "market_state": "CLOSED",
+   "name": "SoundHound AI, Inc.",
+   "regular": {
+    "price": 2.98,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 3.26,
+    "change_pct": -8.589
+   },
+   "pre": null,
+   "post": {
+    "price": 2.955,
+    "time": "2026-12-05T00:59:55Z"
+   },
+   "best": {
+    "price": 2.955,
+    "session": "post",
+    "time": "2026-12-05T00:59:55Z",
+    "age_min": 325.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 2.98,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SOXY": {
+   "yahoo": "SOXY",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSEArca",
+   "market_state": "CLOSED",
+   "name": "YieldMax Target 12 Semiconducto",
+   "regular": {
+    "price": 69.6726,
+    "time": "2026-12-04T20:22:37Z",
+    "prev_close": 73.7218,
+    "change_pct": -5.493
+   },
+   "pre": null,
+   "post": null,
+   "best": {
+    "price": 69.6726,
+    "session": "regular",
+    "time": "2026-12-04T20:22:37Z",
+    "age_min": 602.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 69.6726,
+    "session": "regular",
+    "time": "2026-12-04T20:22:37Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SPCX": {
+   "yahoo": "SPCX",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Space Exploration Technologies ",
+   "regular": {
+    "price": 132.01,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 138.74,
+    "change_pct": -4.851
+   },
+   "pre": null,
+   "post": {
+    "price": 130.75,
+    "time": "2026-12-05T00:59:50Z"
+   },
+   "best": {
+    "price": 130.75,
+    "session": "post",
+    "time": "2026-12-05T00:59:50Z",
+    "age_min": 325.6
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 132.01,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SPOT": {
+   "yahoo": "SPOT",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Spotify Technology S.A.",
+   "regular": {
+    "price": 630.52,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 629.89,
+    "change_pct": 0.1
+   },
+   "pre": null,
+   "post": {
+    "price": 625.04,
+    "time": "2026-12-05T00:56:17Z"
+   },
+   "best": {
+    "price": 625.04,
+    "session": "post",
+    "time": "2026-12-05T00:56:17Z",
+    "age_min": 329.1
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 630.52,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SYK": {
+   "yahoo": "SYK",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Stryker Corporation",
+   "regular": {
+    "price": 316.29,
+    "time": "2026-12-04T21:01:34Z",
+    "prev_close": 313.65,
+    "change_pct": 0.842
+   },
+   "pre": null,
+   "post": {
+    "price": 316.29,
+    "time": "2026-12-04T22:00:51Z"
+   },
+   "best": {
+    "price": 316.29,
+    "session": "post",
+    "time": "2026-12-04T22:00:51Z",
+    "age_min": 504.6
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 316.29,
+    "session": "regular",
+    "time": "2026-12-04T21:01:34Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "SYM": {
+   "yahoo": "SYM",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGM",
+   "market_state": "CLOSED",
+   "name": "Symbotic Inc.",
+   "regular": {
+    "price": 39.3,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 40.59,
+    "change_pct": -3.178
+   },
+   "pre": null,
+   "post": {
+    "price": 38.7,
+    "time": "2026-12-04T23:28:42Z"
+   },
+   "best": {
+    "price": 38.7,
+    "session": "post",
+    "time": "2026-12-04T23:28:42Z",
+    "age_min": 416.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 39.3,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "TDAQ": {
+   "yahoo": "TDAQ",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "Cboe US",
+   "market_state": "CLOSED",
+   "name": "TappAlpha Innovation 100 Growth",
+   "regular": {
+    "price": 23.53,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 24.11,
+    "change_pct": -2.406
+   },
+   "pre": null,
+   "post": {
+    "price": 23.35,
+    "time": "2026-12-05T00:59:49Z"
+   },
+   "best": {
+    "price": 23.35,
+    "session": "post",
+    "time": "2026-12-05T00:59:49Z",
+    "age_min": 325.6
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 23.53,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "TDVI": {
+   "yahoo": "TDVI",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "Cboe US",
+   "market_state": "CLOSED",
+   "name": "FT Vest Technology Dividend Tar",
+   "regular": {
+    "price": 29.17,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 29.96,
+    "change_pct": -2.637
+   },
+   "pre": null,
+   "post": {
+    "price": 29.2,
+    "time": "2026-12-04T23:00:05Z"
+   },
+   "best": {
+    "price": 29.2,
+    "session": "post",
+    "time": "2026-12-04T23:00:05Z",
+    "age_min": 445.3
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 29.17,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "TEM": {
+   "yahoo": "TEM",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Tempus AI, Inc.",
+   "regular": {
+    "price": 63.09,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 64.11,
+    "change_pct": -1.591
+   },
+   "pre": null,
+   "post": {
+    "price": 61.65,
+    "time": "2026-12-05T00:59:41Z"
+   },
+   "best": {
+    "price": 61.65,
+    "session": "post",
+    "time": "2026-12-05T00:59:41Z",
+    "age_min": 325.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 63.09,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "TER": {
+   "yahoo": "TER",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Teradyne, Inc.",
+   "regular": {
+    "price": 235.6,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 254.92,
+    "change_pct": -7.579
+   },
+   "pre": null,
+   "post": {
+    "price": 229.1,
+    "time": "2026-12-05T00:59:02Z"
+   },
+   "best": {
+    "price": 229.1,
+    "session": "post",
+    "time": "2026-12-05T00:59:02Z",
+    "age_min": 326.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 235.6,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "TEVA": {
+   "yahoo": "TEVA",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Teva Pharmaceutical Industries ",
+   "regular": {
+    "price": 40.37,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 39.72,
+    "change_pct": 1.636
+   },
+   "pre": null,
+   "post": {
+    "price": 40.35,
+    "time": "2026-12-04T21:46:30Z"
+   },
+   "best": {
+    "price": 40.35,
+    "session": "post",
+    "time": "2026-12-04T21:46:30Z",
+    "age_min": 518.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 40.37,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "TKO": {
+   "yahoo": "TKO",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "TKO Group Holdings, Inc.",
+   "regular": {
+    "price": 208.37,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 203.96,
+    "change_pct": 2.162
+   },
+   "pre": null,
+   "post": {
+    "price": 208.37,
+    "time": "2026-12-04T21:09:01Z"
+   },
+   "best": {
+    "price": 208.37,
+    "session": "post",
+    "time": "2026-12-04T21:09:01Z",
+    "age_min": 556.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 208.37,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "TKR": {
+   "yahoo": "TKR",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Timken Company (The)",
+   "regular": {
+    "price": 109.72,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 110.26,
+    "change_pct": -0.49
+   },
+   "pre": null,
+   "post": {
+    "price": 109.72,
+    "time": "2026-12-04T21:09:01Z"
+   },
+   "best": {
+    "price": 109.72,
+    "session": "post",
+    "time": "2026-12-04T21:09:01Z",
+    "age_min": 556.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 109.72,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "TME": {
+   "yahoo": "TME",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Tencent Music Entertainment Gro",
+   "regular": {
+    "price": 9.8,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 9.79,
+    "change_pct": 0.102
+   },
+   "pre": null,
+   "post": {
+    "price": 9.7566,
+    "time": "2026-12-05T00:47:27Z"
+   },
+   "best": {
+    "price": 9.7566,
+    "session": "post",
+    "time": "2026-12-05T00:47:27Z",
+    "age_min": 338.0
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 9.8,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "TMUS": {
+   "yahoo": "TMUS",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "T-Mobile US, Inc.",
+   "regular": {
+    "price": 168.17,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 168.72,
+    "change_pct": -0.326
+   },
+   "pre": null,
+   "post": {
+    "price": 169.5,
+    "time": "2026-12-04T23:07:47Z"
+   },
+   "best": {
+    "price": 169.5,
+    "session": "post",
+    "time": "2026-12-04T23:07:47Z",
+    "age_min": 437.6
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 168.17,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "TRMB": {
+   "yahoo": "TRMB",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Trimble Inc.",
+   "regular": {
+    "price": 54.4,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 54.49,
+    "change_pct": -0.165
+   },
+   "pre": null,
+   "post": {
+    "price": 54.4,
+    "time": "2026-12-04T21:00:13Z"
+   },
+   "best": {
+    "price": 54.4,
+    "session": "post",
+    "time": "2026-12-04T21:00:13Z",
+    "age_min": 565.2
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 54.4,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "TSLA": {
+   "yahoo": "TSLA",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Tesla, Inc.",
+   "regular": {
+    "price": 410.65,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 424.76,
+    "change_pct": -3.322
+   },
+   "pre": null,
+   "post": {
+    "price": 405.3199,
+    "time": "2026-12-05T00:59:56Z"
+   },
+   "best": {
+    "price": 405.3199,
+    "session": "post",
+    "time": "2026-12-05T00:59:56Z",
+    "age_min": 325.5
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 410.65,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "TTWO": {
+   "yahoo": "TTWO",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Take-Two Interactive Software, ",
+   "regular": {
+    "price": 232.38,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 229.2,
+    "change_pct": 1.387
+   },
+   "pre": null,
+   "post": {
+    "price": 228.6666,
+    "time": "2026-12-05T00:36:12Z"
+   },
+   "best": {
+    "price": 228.6666,
+    "session": "post",
+    "time": "2026-12-05T00:36:12Z",
+    "age_min": 349.2
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 232.38,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "UBER": {
+   "yahoo": "UBER",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Uber Technologies, Inc.",
+   "regular": {
+    "price": 64.56,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 65.34,
+    "change_pct": -1.194
+   },
+   "pre": null,
+   "post": {
+    "price": 64.31,
+    "time": "2026-12-05T00:56:33Z"
+   },
+   "best": {
+    "price": 64.31,
+    "session": "post",
+    "time": "2026-12-05T00:56:33Z",
+    "age_min": 328.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 64.56,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "UMAC": {
+   "yahoo": "UMAC",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE American",
+   "market_state": "CLOSED",
+   "name": "Unusual Machines, Inc.",
+   "regular": {
+    "price": 11.57,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 13.86,
+    "change_pct": -16.522
+   },
+   "pre": null,
+   "post": {
+    "price": 11.41,
+    "time": "2026-12-05T00:58:25Z"
+   },
+   "best": {
+    "price": 11.41,
+    "session": "post",
+    "time": "2026-12-05T00:58:25Z",
+    "age_min": 327.0
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 11.57,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "URA": {
+   "yahoo": "URA",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSEArca",
+   "market_state": "CLOSED",
+   "name": "Global X Uranium ETF",
+   "regular": {
+    "price": 30.13,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 31.29,
+    "change_pct": -3.707
+   },
+   "pre": null,
+   "post": {
+    "price": 29.86,
+    "time": "2026-12-05T00:59:47Z"
+   },
+   "best": {
+    "price": 29.86,
+    "session": "post",
+    "time": "2026-12-05T00:59:47Z",
+    "age_min": 325.6
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 30.13,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "USAR": {
+   "yahoo": "USAR",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGM",
+   "market_state": "CLOSED",
+   "name": "USA Rare Earth, Inc.",
+   "regular": {
+    "price": 7.51,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 8.0,
+    "change_pct": -6.125
+   },
+   "pre": null,
+   "post": {
+    "price": 7.16,
+    "time": "2026-12-05T00:59:43Z"
+   },
+   "best": {
+    "price": 7.16,
+    "session": "post",
+    "time": "2026-12-05T00:59:43Z",
+    "age_min": 325.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 7.51,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "VDY": {
+   "yahoo": "VDY.TO",
+   "list": "watch",
+   "currency": "CAD",
+   "exchange": "Toronto",
+   "market_state": "CLOSED",
+   "name": "VANGUARD FTSE CDN HIGH DIV YLD ",
+   "regular": {
+    "price": 75.48,
+    "time": "2026-12-04T20:59:58Z",
+    "prev_close": 75.5,
+    "change_pct": -0.026
+   },
+   "pre": null,
+   "post": null,
+   "best": {
+    "price": 75.48,
+    "session": "regular",
+    "time": "2026-12-04T20:59:58Z",
+    "age_min": 565.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 75.48,
+    "session": "regular",
+    "time": "2026-12-04T20:59:58Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "VIAV": {
+   "yahoo": "VIAV",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Viavi Solutions Inc.",
+   "regular": {
+    "price": 30.95,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 33.02,
+    "change_pct": -6.269
+   },
+   "pre": null,
+   "post": {
+    "price": 30.3,
+    "time": "2026-12-05T00:50:28Z"
+   },
+   "best": {
+    "price": 30.3,
+    "session": "post",
+    "time": "2026-12-05T00:50:28Z",
+    "age_min": 334.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 30.95,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "VPG": {
+   "yahoo": "VPG",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Vishay Precision Group, Inc.",
+   "regular": {
+    "price": 51.36,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 53.07,
+    "change_pct": -3.222
+   },
+   "pre": null,
+   "post": {
+    "price": 50.5,
+    "time": "2026-12-05T00:44:27Z"
+   },
+   "best": {
+    "price": 50.5,
+    "session": "post",
+    "time": "2026-12-05T00:44:27Z",
+    "age_min": 341.0
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 51.36,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "VRT": {
+   "yahoo": "VRT",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Vertiv Holdings, LLC",
+   "regular": {
+    "price": 191.54,
+    "time": "2026-12-04T21:00:03Z",
+    "prev_close": 205.54,
+    "change_pct": -6.811
+   },
+   "pre": null,
+   "post": {
+    "price": 187.25,
+    "time": "2026-12-05T00:59:39Z"
+   },
+   "best": {
+    "price": 187.25,
+    "session": "post",
+    "time": "2026-12-05T00:59:39Z",
+    "age_min": 325.8
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 191.54,
+    "session": "regular",
+    "time": "2026-12-04T21:00:03Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "VRTX": {
+   "yahoo": "VRTX",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Vertex Pharmaceuticals Incorpor",
+   "regular": {
+    "price": 547.34,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 532.75,
+    "change_pct": 2.739
+   },
+   "pre": null,
+   "post": {
+    "price": 538.0,
+    "time": "2026-12-04T21:28:32Z"
+   },
+   "best": {
+    "price": 538.0,
+    "session": "post",
+    "time": "2026-12-04T21:28:32Z",
+    "age_min": 536.9
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 547.34,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "VST": {
+   "yahoo": "VST",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Vistra Corp.",
+   "regular": {
+    "price": 129.05,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 133.72,
+    "change_pct": -3.492
+   },
+   "pre": null,
+   "post": {
+    "price": 126.928,
+    "time": "2026-12-05T00:59:02Z"
+   },
+   "best": {
+    "price": 126.928,
+    "session": "post",
+    "time": "2026-12-05T00:59:02Z",
+    "age_min": 326.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 129.05,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "VSXY": {
+   "yahoo": "VSXY",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Victorias Secret & Co.",
+   "regular": {
+    "price": 75.92,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 69.26,
+    "change_pct": 9.616
+   },
+   "pre": null,
+   "post": {
+    "price": 75.9801,
+    "time": "2026-12-05T00:38:24Z"
+   },
+   "best": {
+    "price": 75.9801,
+    "session": "post",
+    "time": "2026-12-05T00:38:24Z",
+    "age_min": 347.0
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 75.92,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "WDC": {
+   "yahoo": "WDC",
+   "list": "pass",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Western Digital Corporation",
+   "regular": {
+    "price": 315.64,
+    "time": "2026-12-04T21:00:01Z",
+    "prev_close": 329.605,
+    "change_pct": -4.237
+   },
+   "pre": null,
+   "post": {
+    "price": 308.8,
+    "time": "2026-12-05T00:58:26Z"
+   },
+   "best": {
+    "price": 308.8,
+    "session": "post",
+    "time": "2026-12-05T00:58:26Z",
+    "age_min": 327.0
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 315.64,
+    "session": "regular",
+    "time": "2026-12-04T21:00:01Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "WMG": {
+   "yahoo": "WMG",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Warner Music Group Corp.",
+   "regular": {
+    "price": 33.19,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 32.6,
+    "change_pct": 1.81
+   },
+   "pre": null,
+   "post": {
+    "price": 33.19,
+    "time": "2026-12-04T21:48:01Z"
+   },
+   "best": {
+    "price": 33.19,
+    "session": "post",
+    "time": "2026-12-04T21:48:01Z",
+    "age_min": 517.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 33.19,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "XE": {
+   "yahoo": "XE",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "X-Energy, Inc.",
+   "regular": {
+    "price": 8.53,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 9.39,
+    "change_pct": -9.159
+   },
+   "pre": null,
+   "post": {
+    "price": 8.5189,
+    "time": "2026-12-05T00:42:03Z"
+   },
+   "best": {
+    "price": 8.5189,
+    "session": "post",
+    "time": "2026-12-05T00:42:03Z",
+    "age_min": 343.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 8.53,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "XPEV": {
+   "yahoo": "XPEV",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "XPeng Inc.",
+   "regular": {
+    "price": 8.07,
+    "time": "2026-12-04T21:01:57Z",
+    "prev_close": 8.24,
+    "change_pct": -2.063
+   },
+   "pre": null,
+   "post": {
+    "price": 8.0222,
+    "time": "2026-12-05T00:56:11Z"
+   },
+   "best": {
+    "price": 8.0222,
+    "session": "post",
+    "time": "2026-12-05T00:56:11Z",
+    "age_min": 329.2
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 8.07,
+    "session": "regular",
+    "time": "2026-12-04T21:01:57Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ZBRA": {
+   "yahoo": "ZBRA",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Zebra Technologies Corporation",
+   "regular": {
+    "price": 332.15,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 328.89,
+    "change_pct": 0.991
+   },
+   "pre": null,
+   "post": {
+    "price": 332.15,
+    "time": "2026-12-04T21:00:13Z"
+   },
+   "best": {
+    "price": 332.15,
+    "session": "post",
+    "time": "2026-12-04T21:00:13Z",
+    "age_min": 565.2
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 332.15,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ZETA": {
+   "yahoo": "ZETA",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NYSE",
+   "market_state": "CLOSED",
+   "name": "Zeta Global Holdings Corp.",
+   "regular": {
+    "price": 35.54,
+    "time": "2026-12-04T21:00:02Z",
+    "prev_close": 36.29,
+    "change_pct": -2.067
+   },
+   "pre": null,
+   "post": {
+    "price": 34.9,
+    "time": "2026-12-05T00:50:42Z"
+   },
+   "best": {
+    "price": 34.9,
+    "session": "post",
+    "time": "2026-12-05T00:50:42Z",
+    "age_min": 334.7
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 35.54,
+    "session": "regular",
+    "time": "2026-12-04T21:00:02Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  },
+  "ZS": {
+   "yahoo": "ZS",
+   "list": "watch",
+   "currency": "USD",
+   "exchange": "NasdaqGS",
+   "market_state": "CLOSED",
+   "name": "Zscaler, Inc.",
+   "regular": {
+    "price": 296.94,
+    "time": "2026-12-04T21:00:00Z",
+    "prev_close": 302.75,
+    "change_pct": -1.919
+   },
+   "pre": null,
+   "post": {
+    "price": 295.0,
+    "time": "2026-12-05T00:58:59Z"
+   },
+   "best": {
+    "price": 295.0,
+    "session": "post",
+    "time": "2026-12-05T00:58:59Z",
+    "age_min": 326.4
+   },
+   "suspect": false,
+   "fresh": true,
+   "use": {
+    "price": 296.94,
+    "session": "regular",
+    "time": "2026-12-04T21:00:00Z",
+    "why": "last trading day's close"
+   },
+   "note": "stock quote kept from the morning update (no weekend trading); stock quote kept from the morning update (no weekend trading)"
+  }
+ },
+ "macro": {
+  "brent": {
+   "yahoo": "BZ=F",
+   "price": 91.63,
+   "prev_close": 92.94,
+   "time": "2026-12-04T21:59:30Z",
+   "market_state": "CLOSED"
+  },
+  "wti": {
+   "yahoo": "CL=F",
+   "price": 83.15,
+   "prev_close": 84.36,
+   "time": "2026-12-04T21:59:58Z",
+   "market_state": "CLOSED"
+  },
+  "natgas": {
+   "yahoo": "NG=F",
+   "price": 3.584,
+   "prev_close": 3.659,
+   "time": "2026-12-04T21:59:57Z",
+   "market_state": "CLOSED"
+  },
+  "gold": {
+   "yahoo": "GC=F",
+   "price": 3783.3,
+   "prev_close": 3770.9,
+   "time": "2026-12-04T21:59:58Z",
+   "market_state": "CLOSED"
+  },
+  "copper": {
+   "yahoo": "HG=F",
+   "price": 5.6555,
+   "prev_close": 5.6955,
+   "time": "2026-12-04T21:59:41Z",
+   "market_state": "CLOSED"
+  },
+  "us10y_yield": {
+   "yahoo": "^TNX",
+   "price": 5.0220003,
+   "prev_close": 5.076,
+   "time": "2026-12-04T19:59:54Z",
+   "market_state": "CLOSED"
+  },
+  "us5y_yield": {
+   "yahoo": "^FVX",
+   "price": 4.859,
+   "prev_close": 4.923,
+   "time": "2026-12-04T19:59:54Z",
+   "market_state": "CLOSED"
+  },
+  "us13w_yield": {
+   "yahoo": "^IRX",
+   "price": 4.218,
+   "prev_close": 4.213,
+   "time": "2026-12-04T19:59:54Z",
+   "market_state": "CLOSED"
+  },
+  "us30y_yield": {
+   "yahoo": "^TYX",
+   "price": 5.378,
+   "prev_close": 5.418,
+   "time": "2026-12-04T19:59:54Z",
+   "market_state": "CLOSED"
+  },
+  "vix": {
+   "yahoo": "^VIX",
+   "price": 21.67,
+   "prev_close": 18.46,
+   "time": "2026-12-04T21:15:01Z",
+   "market_state": "CLOSED"
+  },
+  "sp500": {
+   "yahoo": "^GSPC",
+   "price": 7297.07,
+   "prev_close": 7405.98,
+   "time": "2026-12-04T21:45:25Z",
+   "market_state": "CLOSED"
+  },
+  "nasdaq": {
+   "yahoo": "^IXIC",
+   "price": 24186.78,
+   "prev_close": 24773.0,
+   "time": "2026-12-04T22:15:59Z",
+   "market_state": "CLOSED"
+  },
+  "tsx": {
+   "yahoo": "^GSPTSE",
+   "price": 35458.83,
+   "prev_close": 35471.6,
+   "time": "2026-12-04T21:20:00Z",
+   "market_state": "CLOSED"
+  },
+  "sp_futures": {
+   "yahoo": "ES=F",
+   "price": 7305.0,
+   "prev_close": 7415.5,
+   "time": "2026-12-04T21:59:59Z",
+   "market_state": "CLOSED"
+  },
+  "nasdaq_futures": {
+   "yahoo": "NQ=F",
+   "price": 26937.75,
+   "prev_close": 27656.5,
+   "time": "2026-12-04T21:59:59Z",
+   "market_state": "CLOSED"
+  },
+  "bitcoin": {
+   "yahoo": "BTC-USD",
+   "price": 43479.87,
+   "prev_close": 43019.67,
+   "time": "2026-12-06T01:37:21Z",
+   "market_state": "REGULAR",
+   "age_min": -0.0,
+   "fresh": true
+  },
+  "ether": {
+   "yahoo": "ETH-USD",
+   "price": 1347.6,
+   "prev_close": 1327.936,
+   "time": "2026-12-06T01:37:19Z",
+   "market_state": "REGULAR",
+   "age_min": 0.0,
+   "fresh": true
+  },
+  "solana": {
+   "yahoo": "SOL-USD",
+   "price": 58.18,
+   "prev_close": 56.544224,
+   "time": "2026-12-06T01:37:20Z",
+   "market_state": "REGULAR",
+   "age_min": 0.0,
+   "fresh": true
+  },
+  "usdcad": {
+   "yahoo": "CAD=X",
+   "price": 1.4234,
+   "prev_close": 1.42633,
+   "time": "2026-12-05T22:00:35Z",
+   "market_state": "CLOSED"
+  },
+  "dxy": {
+   "yahoo": "DX-Y.NYB",
+   "price": 104.945,
+   "prev_close": 104.898,
+   "time": "2026-12-04T21:59:59Z",
+   "market_state": "CLOSED"
+  },
+  "spy": {
+   "yahoo": "SPY",
+   "price": 728.08,
+   "prev_close": 739.18,
+   "time": "2026-12-04T21:00:00Z",
+   "market_state": "CLOSED"
+  },
+  "xiu": {
+   "yahoo": "XIU.TO",
+   "price": 52.96,
+   "prev_close": 52.94,
+   "time": "2026-12-04T20:59:59Z",
+   "market_state": "CLOSED"
+  }
+ },
+ "fred": {
+  "hy_oas": {
+   "series": "BAMLH0A0HYM2",
+   "value": 3.48,
+   "date": "2026-12-03"
+  },
+  "us10y": {
+   "series": "DGS10",
+   "value": 5.08,
+   "date": "2026-12-03"
+  },
+  "us2y": {
+   "series": "DGS2",
+   "value": 4.86,
+   "date": "2026-12-03"
+  }
+ },
+ "movers": [],
+ "movement": {
+  "triggered": true,
+  "reasons": [
+   "bitcoin -10.7% since the last trading-day close",
+   "ether -12.3% since the last trading-day close",
+   "solana -6.5% since the last trading-day close"
+  ],
+  "moves": {
+   "bitcoin since the morning update": -2.9,
+   "bitcoin since the last trading-day close": -10.72,
+   "ether since the morning update": -4.28,
+   "ether since the last trading-day close": -12.32,
+   "solana since the morning update": 0.64,
+   "solana since the last trading-day close": -6.51
+  }
+ },
+ "refs": {}
+}
