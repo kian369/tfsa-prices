@@ -11,6 +11,9 @@ name: prices
 # only the one that lands in a Toronto window.
 # A manual start with an explicit slot always runs; mode=fundamentals is for card refreshes; a push to main runs a
 # test pull.
+# Every run ends by re-enabling this workflow through the API. GitHub switches scheduled workflows off in a public
+# repo after 60 days without repository activity, and this repo's only regular commits go to the prices branch, so
+# the call keeps the timer (and the cron-job.org starts, which need the workflow enabled) alive without dummy commits.
 on:
   schedule:
     - cron: "56 13,14 * * *"   # 09:56 Toronto
@@ -35,6 +38,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # only for the keep-alive call in the last step
 
 concurrency:
   group: prices
@@ -153,3 +157,12 @@ jobs:
           git commit -qm "prices $(date -u +%Y-%m-%dT%H:%M:%SZ)"
           git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" prices
           python -c "import json;s=json.load(open('tfsa_robot_status.json'));print(json.dumps({k:s.get(k) for k in ('slot','ok','quoted','fresh','requested','seconds','yahoo_requests','errors')}))"
+
+      - name: Keep the workflow enabled (GitHub turns scheduled workflows off after 60 days without repo activity)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X PUT "repos/${{ github.repository }}/actions/workflows/prices.yml/enable" >/dev/null \
+            && echo "keep-alive: workflow enable call accepted" || echo "keep-alive: enable call failed (not fatal)"

@@ -23,7 +23,7 @@ import traceback
 from collections import Counter
 from zoneinfo import ZoneInfo
 
-VERSION = "gh-1.1"
+VERSION = "gh-1.2"
 ET = ZoneInfo("America/Toronto")
 UTC = dt.timezone.utc
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -286,6 +286,28 @@ def fred_block():
     return out
 
 
+def earnings_block(tickers, raw, now, prev_doc):
+    """Next report dates from the same batch feed (Yahoo's earnings calendar fields), as Toronto dates, so the report
+    can follow a date that moved between card refreshes at no extra request. `start` and `end` differ when Yahoo only
+    has an estimated window. A name the feed gives no date for (an ETF, or a quote that came from a fallback source)
+    keeps its last entry while that is still ahead."""
+    prev = (prev_doc or {}).get("earnings") or {}
+    today = now.astimezone(ET).date().isoformat()
+    out = {}
+    for r in tickers:
+        q = raw.get(r["yahoo"]) or {}
+        s = ts(q.get("earningsTimestampStart")) or ts(q.get("earningsTimestamp"))
+        e = ts(q.get("earningsTimestampEnd")) or s
+        if s:
+            d = {"start": s.astimezone(ET).date().isoformat(), "end": max(s, e).astimezone(ET).date().isoformat()}
+            if "isEarningsDateEstimate" in q:
+                d["estimate"] = bool(q.get("isEarningsDateEstimate"))
+            out[r["ticker"]] = d
+        elif ((prev.get(r["ticker"]) or {}).get("end") or "") >= today:
+            out[r["ticker"]] = prev[r["ticker"]]
+    return out
+
+
 def build(slot, tickers, raw, cfg, now, prev_doc):
     today = now.astimezone(ET).date()
     quotes = {}
@@ -379,6 +401,7 @@ def build(slot, tickers, raw, cfg, now, prev_doc):
                    "missing": missing, "stale": stale, "suspect": suspect},
         "quotes": {r["ticker"]: quotes[r["ticker"]] for r in sorted(tickers, key=lambda r: r["ticker"]) if r["ticker"] in quotes},
         "macro": macro, "fred": None, "movers": movers, "movement": None, "refs": refs,
+        "earnings": earnings_block(tickers, raw, now, prev_doc),
     }
     return doc
 
