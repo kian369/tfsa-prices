@@ -2,14 +2,15 @@ name: prices
 
 # Runs a few minutes before each claude.ai report (10:10, 16:10, 20:10 Toronto), so the report only reads the
 # public prices branch and never needs to log in to GitHub.
-# Since Dec 10, 2026 cron-job.org starts it on time with workflow_dispatch (blank slot = from Toronto time):
-# 09:56 and 19:56 every day, 16:04 Monday to Friday. GitHub's own timer below fired late or not at all
-# (1 of 30 timed runs on time, Dec 5-10), so it is only a backup now.
-# Toronto times: 09:56 (open; weekend on Sat/Sun), 16:04 (close; weekdays only), 19:56 (night; weekend_check on Sat/Sun),
-# each with a backup run 7 minutes later (10:03, 16:11, 20:03) in case GitHub delays or drops the first one.
-# A backup skips itself when its slot already succeeded in the last 25 minutes, so a slot is pulled once.
-# Each time is listed twice in UTC (EST and EDT); the "Which slot" step runs only the one that lands in the Toronto window.
-# workflow_dispatch is kept for manual pulls and fundamentals; a push to main runs a test pull.
+# Since Dec 10, 2026 cron-job.org starts it on time with workflow_dispatch and a blank slot (the slot comes from
+# Toronto time): 09:56 and 19:56 every day, 16:04 Monday to Friday, each with a backup start 4 minutes later
+# (10:00, 20:00, 16:08). Those blank starts count as timer runs: a run skips itself, before installing anything,
+# when its slot already succeeded in the last 25 minutes, so each slot is pulled once.
+# GitHub's own timer below is a second backup. Dec 5-10 it started only 1 of 30 timed runs inside its window (it
+# fires hours late or not at all), so each time is listed twice in UTC (EST and EDT) and the "Which slot" step runs
+# only the one that lands in a Toronto window.
+# A manual start with an explicit slot always runs; mode=fundamentals is for card refreshes; a push to main runs a
+# test pull.
 on:
   schedule:
     - cron: "56 13,14 * * *"   # 09:56 Toronto
@@ -21,7 +22,7 @@ on:
   workflow_dispatch:
     inputs:
       slot:
-        description: "open, close, night, weekend, weekend_check or manual (blank = from Toronto time)"
+        description: "open, close, night, weekend, weekend_check or manual (blank = from Toronto time, skipped if that slot already ran in the last 25 minutes)"
         required: false
         default: ""
       mode:
@@ -44,66 +45,58 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Which slot (on the timer, only inside a Toronto window)
+      - name: Which slot (timer runs and blank starts take it from Toronto time)
         id: when
         env:
           EVENT: ${{ github.event_name }}
           SLOT_IN: ${{ inputs.slot }}
+          MODE_IN: ${{ inputs.mode }}
         run: |
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import os, datetime as dt
           from zoneinfo import ZoneInfo
-          if os.environ["EVENT"] != "schedule":
-              print("run=yes"); print("slot=" + os.environ.get("SLOT_IN", ""))
-              raise SystemExit
+          ev, slot_in, mode = os.environ["EVENT"], os.environ.get("SLOT_IN", ""), os.environ.get("MODE_IN") or "prices"
           now = dt.datetime.now(ZoneInfo("America/Toronto"))
-          m, wk, slot = now.hour * 60 + now.minute, now.weekday() < 5, ""
-          if 9 * 60 + 40 <= m <= 10 * 60 + 40:
-              slot = "open" if wk else "weekend"
-          elif 15 * 60 + 50 <= m <= 16 * 60 + 50:
-              slot = "close" if wk else ""
-          elif 19 * 60 + 40 <= m <= 20 * 60 + 40:
-              slot = "night" if wk else "weekend_check"
-          print("run=" + ("yes" if slot else "no")); print("slot=" + slot)
+          m, wk = now.hour * 60 + now.minute, now.weekday() < 5
+          if ev == "schedule":  # GitHub's timer: only inside a Toronto window
+              slot = ""
+              if 9 * 60 + 40 <= m <= 10 * 60 + 40:
+                  slot = "open" if wk else "weekend"
+              elif 15 * 60 + 50 <= m <= 16 * 60 + 50:
+                  slot = "close" if wk else ""
+              elif 19 * 60 + 40 <= m <= 20 * 60 + 40:
+                  slot = "night" if wk else "weekend_check"
+              print("run=" + ("yes" if slot else "no")); print("slot=" + slot); print("timer=yes")
+          elif ev == "workflow_dispatch" and not slot_in and mode == "prices":
+              # cron-job.org's starts (and any blank manual start): the same rule as fetch_prices.auto_slot
+              if wk:
+                  slot = "open" if now.hour < 12 else ("close" if now.hour < 18 else "night")
+              else:
+                  slot = "weekend" if now.hour < 15 else "weekend_check"
+              print("run=yes"); print("slot=" + slot); print("timer=yes")
+          else:  # an explicit slot, fundamentals, or a push: always runs
+              print("run=yes"); print("slot=" + slot_in); print("timer=no")
           PY
           cat "$GITHUB_OUTPUT"
 
-      - uses: actions/checkout@v4
-        if: steps.when.outputs.run == 'yes'
-
-      - uses: actions/setup-python@v5
-        if: steps.when.outputs.run == 'yes'
-        with:
-          python-version: "3.12"
-          cache: pip
-
-      - name: Install
-        if: steps.when.outputs.run == 'yes'
-        run: pip install -q -r requirements.txt
-
-      - name: Previous prices (for the weekend check and to never replace good prices with a failed run)
-        if: steps.when.outputs.run == 'yes'
-        run: |
-          mkdir -p prev
-          if git fetch -q --depth=1 origin prices 2>/dev/null; then
-            git archive FETCH_HEAD | tar -x -C prev
-          fi
-          ls prev || true
-
-      - name: Already done? (timer runs only; a backup skips a slot that already succeeded)
+      - name: Already done? (timer runs only; checked before anything is installed)
         id: done
         if: steps.when.outputs.run == 'yes'
         env:
-          EVENT: ${{ github.event_name }}
+          TIMER: ${{ steps.when.outputs.timer }}
           SLOT: ${{ steps.when.outputs.slot }}
+          REPO: ${{ github.repository }}
+          TOKEN: ${{ github.token }}
         run: |
+          rm -rf "$RUNNER_TEMP/prev"
+          git clone -q --depth 1 -b prices "https://x-access-token:${TOKEN}@github.com/${REPO}.git" "$RUNNER_TEMP/prev" 2>/dev/null || mkdir -p "$RUNNER_TEMP/prev"
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, os, datetime as dt
           skip = "no"
           try:
-              s = json.load(open("prev/tfsa_robot_status.json"))
+              s = json.load(open(os.path.join(os.environ["RUNNER_TEMP"], "prev", "tfsa_robot_status.json")))
               age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(s["last_attempt"].replace("Z", "+00:00"))).total_seconds()
-              if os.environ["EVENT"] == "schedule" and s.get("ok") and s.get("slot") == os.environ["SLOT"] and age < 25 * 60:
+              if os.environ["TIMER"] == "yes" and s.get("ok") and s.get("slot") == os.environ["SLOT"] and age < 25 * 60:
                   skip = "yes"
           except Exception:
               pass
@@ -111,12 +104,34 @@ jobs:
           PY
           cat "$GITHUB_OUTPUT"
 
+      - uses: actions/checkout@v4
+        if: steps.when.outputs.run == 'yes' && steps.done.outputs.skip != 'yes'
+
+      - uses: actions/setup-python@v5
+        if: steps.when.outputs.run == 'yes' && steps.done.outputs.skip != 'yes'
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        if: steps.when.outputs.run == 'yes' && steps.done.outputs.skip != 'yes'
+        run: pip install -q -r requirements.txt
+
+      - name: Previous prices (for the weekend check and to never replace good prices with a failed run)
+        if: ${{ steps.when.outputs.run == 'yes' && steps.done.outputs.skip != 'yes' && inputs.mode != 'fundamentals' }}
+        run: |
+          mkdir -p prev
+          if git -C "$RUNNER_TEMP/prev" rev-parse -q --verify HEAD >/dev/null 2>&1; then
+            git -C "$RUNNER_TEMP/prev" archive HEAD | tar -x -C prev
+          fi
+          ls prev || true
+
       - name: Pull prices
         if: ${{ steps.when.outputs.run == 'yes' && steps.done.outputs.skip != 'yes' && inputs.mode != 'fundamentals' }}
         run: python fetch_prices.py --slot "${{ steps.when.outputs.slot }}" --prev prev --out out
 
       - name: Pull fundamentals (separate branch, never touches the prices branch)
-        if: ${{ steps.when.outputs.run == 'yes' && inputs.mode == 'fundamentals' }}
+        if: ${{ steps.when.outputs.run == 'yes' && steps.done.outputs.skip != 'yes' && inputs.mode == 'fundamentals' }}
         run: |
           python fetch_fundamentals.py fund
           cd fund
