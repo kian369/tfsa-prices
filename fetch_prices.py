@@ -23,7 +23,7 @@ import traceback
 from collections import Counter
 from zoneinfo import ZoneInfo
 
-VERSION = "gh-1.2"
+VERSION = "gh-1.3"
 ET = ZoneInfo("America/Toronto")
 UTC = dt.timezone.utc
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -447,6 +447,132 @@ def crypto_close_ref(yahoo, day):
     return out
 
 
+# ----------------------------------------------------------------------------- the 200-week line (gh-1.3)
+
+WEEKS = 200            # the 200-week simple average of weekly closes (split-adjusted, as charting sites show it)
+WEEKLY_RANGE = "10y"   # ten years of weekly bars: the line today plus about six years of its history
+RETEST_ARM = 1.15      # a retest counts only after a weekly close was at least 15% above the line ...
+RETEST_TOUCH = 1.03    # ... and then a weekly low came within 3% of it, or went under it
+RETEST_AFTER = 26      # how a retest went: the close 26 weeks after the touch week
+WEEKLY_BUDGET_S = 330  # time allowed for the weekly pull in one run; names left over are done by the next pull
+
+
+def last_completed_friday(now):
+    """The Friday of the last finished trading week (a week counts as finished from Friday 18:00 Toronto)."""
+    et = now.astimezone(ET)
+    back = (et.weekday() - 4) % 7
+    fri = et.date() - dt.timedelta(days=back)
+    if back == 0 and et.hour < 18:
+        fri -= dt.timedelta(days=7)
+    return fri
+
+
+def weekly_bars(res, through):
+    """(Monday of the week, close, low) for each finished week up to `through`, one bar per week."""
+    tz = ZoneInfo(((res.get("meta") or {}).get("exchangeTimezoneName")) or "America/New_York")
+    q = ((res.get("indicators") or {}).get("quote") or [{}])[0]
+    weeks = {}
+    for t, c, lo in zip(res.get("timestamp") or [], q.get("close") or [], q.get("low") or []):
+        if t is None or not num(c):
+            continue
+        d = dt.datetime.fromtimestamp(t, tz).date()
+        mon = d - dt.timedelta(days=d.weekday())
+        if mon > through:
+            continue  # the week still in progress
+        weeks[mon] = (mon, float(c), num(lo) or float(c))  # a later bar in the same week replaces an earlier one
+    return [weeks[k] for k in sorted(weeks)]
+
+
+def wma_stats(bars):
+    """The 200-week line now, its 13-week slope, and every earlier retest of it with how it went."""
+    closes = [c for _, c, _ in bars]
+    n = len(closes)
+    out = {"weeks": n}
+    if n < WEEKS:
+        return out
+    sma = [None] * n
+    run = sum(closes[:WEEKS])
+    sma[WEEKS - 1] = run / WEEKS
+    for i in range(WEEKS, n):
+        run += closes[i] - closes[i - WEEKS]
+        sma[i] = run / WEEKS
+    out["value"] = round(sma[-1], 4)
+    out["last_week"] = bars[-1][0].isoformat()
+    out["last_close"] = round(closes[-1], 4)
+    out["slope_13w_pct"] = round((sma[-1] / sma[-14] - 1) * 100, 2) if n >= WEEKS + 13 else None
+    below = 0
+    for i in range(n - 1, WEEKS - 2, -1):
+        if closes[i] < sma[i]:
+            below += 1
+        else:
+            break
+    out["weeks_below"] = below
+    eps, armed = [], False
+    for i in range(WEEKS - 1, n):
+        if closes[i] >= RETEST_ARM * sma[i]:
+            armed = True
+            continue
+        if armed and bars[i][2] <= RETEST_TOUCH * sma[i]:
+            after = (closes[i + RETEST_AFTER] / closes[i] - 1) * 100 if i + RETEST_AFTER < n else None
+            eps.append({"week": bars[i][0].isoformat(), "close_vs_line_pct": round((closes[i] / sma[i] - 1) * 100, 1),
+                        "after_26w_pct": round(after, 1) if after is not None else None})
+            armed = False
+    out["retests"] = len(eps)
+    out["scored"] = sum(1 for e in eps if e["after_26w_pct"] is not None)
+    out["held"] = sum(1 for e in eps if (e["after_26w_pct"] or 0) > 0)
+    out["last_retests"] = eps[-3:]
+    return out
+
+
+def weekly_block(tickers, yahoo, prev_doc, now, mock=None):
+    """Weekly bars change once a week: a pull recomputes the 200-week line only for a new finished week
+    (or names it has not done yet) and otherwise carries the last block forward."""
+    through = last_completed_friday(now)
+    prev = (prev_doc or {}).get("wma200") or {}
+    names = dict(prev.get("names") or {}) if prev.get("through") == through.isoformat() else {}
+    todo = [r for r in tickers if r["ticker"] not in names]
+    if not todo:
+        return prev
+    if mock is None and yahoo.s is None:
+        yahoo.connect()
+    t0, done, failed = time.time(), 0, []
+    for r in todo:
+        if time.time() - t0 > WEEKLY_BUDGET_S:
+            log("200-week line: time budget used, %d names left for the next pull" % (len(todo) - done - len(failed)))
+            break
+        sym = r["yahoo"]
+        try:
+            if mock is not None:
+                res = mock.get(sym)
+            else:
+                res = None
+                for attempt in range(3):
+                    resp = yahoo.s.get("https://query1.finance.yahoo.com/v8/finance/chart/%s" % sym,
+                                       params={"range": WEEKLY_RANGE, "interval": "1wk", "events": "split"}, timeout=25)
+                    yahoo.requests += 1
+                    if resp.status_code == 429:
+                        time.sleep(20)
+                        continue
+                    resp.raise_for_status()
+                    res = ((resp.json().get("chart") or {}).get("result") or [None])[0]
+                    break
+                time.sleep(0.25)
+            if not res:
+                failed.append(r["ticker"])
+                continue
+            names[r["ticker"]] = wma_stats(weekly_bars(res, through))
+            done += 1
+        except Exception as e:  # noqa: BLE001
+            failed.append(r["ticker"])
+            log("200-week %s: %s" % (r["ticker"], e))
+    log("200-week line: %d names computed through the week of %s, %d failed%s" % (
+        done, through.isoformat(), len(failed), (": " + " ".join(failed[:20])) if failed else ""))
+    return {"through": through.isoformat(), "computed_at": iso(now), "weeks_needed": WEEKS, "range": WEEKLY_RANGE,
+            "rule": "weekly closes, split-adjusted; retest = a weekly low within 3% of the line after a close at least "
+                    "15% above it; outcome = the close 26 weeks later",
+            "names": names}
+
+
 def weekend_check(prev_doc, yahoo, cfg, now, status):
     """Light 18:30 check: crypto (and Sunday futures). Returns a rewritten doc only if something moved."""
     sunday_futures = now.astimezone(ET).weekday() == 6 and now.astimezone(ET).hour >= 18
@@ -503,6 +629,7 @@ def main():
     ap.add_argument("--prev", default="prev")
     ap.add_argument("--out", default="out")
     ap.add_argument("--mock", help="raw quote JSON for offline tests")
+    ap.add_argument("--mock-weekly", dest="mock_weekly", help="weekly chart results by Yahoo symbol, for offline tests")
     a = ap.parse_args()
     t0 = time.time()
     now = dt.datetime.now(UTC)
@@ -581,6 +708,15 @@ def main():
                 except Exception as e:  # noqa: BLE001
                     log("brent history: %s" % e)
             doc["fred"] = {} if a.mock else fred_block()
+            try:
+                mock_w = json.load(open(a.mock_weekly, encoding="utf-8")) if a.mock_weekly else None
+                if a.mock and mock_w is None:
+                    doc["wma200"] = (prev_doc or {}).get("wma200")
+                else:
+                    doc["wma200"] = weekly_block(tickers, yahoo, prev_doc, now, mock_w)
+            except Exception as e:  # noqa: BLE001
+                log("200-week line: %s" % e)
+                doc["wma200"] = (prev_doc or {}).get("wma200")
             status.update(ok=doc["counts"]["quoted"] >= 150, quoted=doc["counts"]["quoted"], fresh=doc["counts"]["fresh"],
                           source=doc["source"])
             if not status["ok"]:
