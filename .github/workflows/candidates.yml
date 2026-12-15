@@ -1,0 +1,27 @@
+name: candidate research pull (manual, one-off)
+on:
+  workflow_dispatch:
+    inputs:
+      symbols:
+        description: "space-separated Yahoo symbols"
+        required: true
+permissions:
+  contents: read
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q curl_cffi
+      - env:
+          SYMS: ${{ inputs.symbols }}
+        run: python scratch/candidates.py "$SYMS"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: candidates
+          path: candidates.json
+          retention-days: 3
