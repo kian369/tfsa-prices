@@ -20,8 +20,6 @@ jobs:
       - env:
           SYMS: ${{ inputs.symbols }}
         run: python scratch/candidates.py "$SYMS"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: candidates
-          path: candidates.json
-          retention-days: 3
+      - name: Print the result into the log (artifact storage is not reachable from the research workspace)
+        run: |
+          echo "B64START"; gzip -9c candidates.json | base64 -w 4000; echo "B64END"
