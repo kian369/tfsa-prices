@@ -3,6 +3,8 @@ AAPL,AAPL,watch,USD
 ABNB,ABNB,watch,USD
 ABSI,ABSI,watch,USD
 ADBE,ADBE,watch,USD
+ADI,ADI,watch,USD
+ADSK,ADSK,watch,USD
 AEHR,AEHR,watch,USD
 AGLT,AGLT,watch,USD
 AIG,AIG,watch,USD
@@ -15,6 +17,7 @@ AMKR,AMKR,watch,USD
 AMZN,AMZN,watch,USD
 ANET,ANET,watch,USD
 APP,APP,watch,USD
+ARGX,ARGX,watch,USD
 ASML,ASML,watch,USD
 ASST,ASST,watch,USD
 ATI,ATI,watch,USD
@@ -31,6 +34,7 @@ BN,BN,watch,USD
 BRK.B,BRK-B,watch,USD
 BRO,BRO,watch,USD
 C,C,watch,USD
+CAT,CAT,watch,USD
 CDNS,CDNS,watch,USD
 CEG,CEG,watch,USD
 CGNX,CGNX,watch,USD
@@ -45,6 +49,7 @@ CRDO,CRDO,watch,USD
 CRSP,CRSP,watch,USD
 CRWD,CRWD,watch,USD
 DDOG,DDOG,watch,USD
+DHR,DHR,watch,USD
 DKNG,DKNG,watch,USD
 DLTR,DLTR,watch,USD
 DOL.TO,DOL.TO,watch,CAD
@@ -66,6 +71,7 @@ GMED,GMED,watch,USD
 GOOG,GOOG,watch,USD
 GOOS,GOOS,watch,USD
 GPIQ,GPIQ,watch,USD
+GRMN,GRMN,watch,USD
 GXO,GXO,watch,USD
 HII,HII,watch,USD
 HIMS,HIMS,watch,USD
@@ -98,6 +104,7 @@ MELI,MELI,watch,USD
 META,META,watch,USD
 MOG.A,MOG-A,watch,USD
 MP,MP,watch,USD
+MPWR,MPWR,watch,USD
 MRVL,MRVL,watch,USD
 MSFT,MSFT,watch,USD
 MSTR,MSTR,watch,USD
@@ -123,6 +130,7 @@ OVL,OVL,watch,USD
 PANW,PANW,watch,USD
 PENG,PENG,watch,USD
 PFE,PFE,watch,USD
+PH,PH,watch,USD
 PL,PL,watch,USD
 PLTR,PLTR,watch,USD
 POWI,POWI,watch,USD
@@ -161,15 +169,18 @@ SYK,SYK,watch,USD
 SYM,SYM,watch,USD
 TDAQ,TDAQ,watch,USD
 TDVI,TDVI,watch,USD
+TDY,TDY,watch,USD
 TEM,TEM,watch,USD
 TER,TER,watch,USD
 TEVA,TEVA,watch,USD
 TKO,TKO,watch,USD
 TKR,TKR,watch,USD
 TME,TME,watch,USD
+TMO,TMO,watch,USD
 TMUS,TMUS,watch,USD
 TRMB,TRMB,watch,USD
 TSLA,TSLA,watch,USD
+TSM,TSM,watch,USD
 TTWO,TTWO,watch,USD
 UBER,UBER,watch,USD
 UMAC,UMAC,watch,USD
