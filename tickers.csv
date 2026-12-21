@@ -2,7 +2,6 @@ ticker,yahoo,list,currency
 AAPL,AAPL,watch,USD
 ABNB,ABNB,watch,USD
 ABSI,ABSI,watch,USD
-ADBE,ADBE,watch,USD
 ADI,ADI,watch,USD
 ADSK,ADSK,watch,USD
 AEHR,AEHR,watch,USD
@@ -32,8 +31,6 @@ BE,BE,watch,USD
 BKNG,BKNG,watch,USD
 BN,BN,watch,USD
 BRK.B,BRK-B,watch,USD
-BRO,BRO,watch,USD
-C,C,watch,USD
 CAT,CAT,watch,USD
 CDNS,CDNS,watch,USD
 CEG,CEG,watch,USD
@@ -77,7 +74,6 @@ HII,HII,watch,USD
 HIMS,HIMS,watch,USD
 HON,HON,watch,USD
 HOOD,HOOD,watch,USD
-HSY,HSY,watch,USD
 HYFT,HYFT,watch,USD
 HYLN,HYLN,watch,USD
 INFQ,INFQ,watch,USD
@@ -177,7 +173,6 @@ TKO,TKO,watch,USD
 TKR,TKR,watch,USD
 TME,TME,watch,USD
 TMO,TMO,watch,USD
-TMUS,TMUS,watch,USD
 TRMB,TRMB,watch,USD
 TSLA,TSLA,watch,USD
 TSM,TSM,watch,USD
