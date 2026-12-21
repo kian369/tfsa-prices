@@ -3,7 +3,7 @@
 import csv, datetime as dt, gzip, json, os, sys, time
 import requests
 OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True)
-UA = {"User-Agent": "tfsa-prices card audit (github.com/kian369/tfsa-prices)", "Accept-Encoding": "gzip"}
+UA = {"User-Agent": "tfsa-prices research, https://github.com/kian369/tfsa-prices tfsa-price-robot@users.noreply.github.com", "Accept-Encoding": "gzip, deflate"}
 S = requests.Session(); S.headers.update(UA)
 def get(u):
     for a in range(4):
@@ -11,7 +11,8 @@ def get(u):
         if r.status_code in (403, 429, 503): time.sleep(8); continue
         return r
     return r
-m = {v["ticker"]: v["cik_str"] for v in get("https://www.sec.gov/files/company_tickers.json").json().values()}
+r0 = get("https://www.sec.gov/files/company_tickers.json"); print("tickers HTTP", r0.status_code, len(r0.content), r0.text[:120].replace("\n", " "))
+m = {v["ticker"]: v["cik_str"] for v in r0.json().values()}
 L = [r["yahoo"] for r in csv.DictReader(open("tickers.csv", encoding="utf-8")) if r.get("yahoo")] + ["GE", "CRS"]
 FLOW = {"rev": ["RevenueFromContractWithCustomerExcludingAssessedTax", "Revenues", "RevenueFromContractWithCustomerIncludingAssessedTax", "SalesRevenueNet", "RevenuesNetOfInterestExpense"],
         "cogs": ["CostOfRevenue", "CostOfGoodsAndServicesSold", "CostOfGoodsSold"], "gp": ["GrossProfit"], "op": ["OperatingIncomeLoss"],
