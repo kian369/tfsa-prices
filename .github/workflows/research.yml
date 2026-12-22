@@ -1,0 +1,22 @@
+name: research-once
+# One-off research pull, started by hand and removed after use. Never touches the prices branch.
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -q -r requirements.txt numpy requests
+      - run: python scratch/research4.py "$RUNNER_TEMP/out"
+      - run: |
+          cd "$RUNNER_TEMP/out" && ls -la && du -sh .
+          git init -q -b research-tmp2
+          git config user.name "tfsa-price-robot"
+          git config user.email "tfsa-price-robot@users.noreply.github.com"
+          git add -A && git commit -qm "one-off research data"
+          git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" research-tmp2
