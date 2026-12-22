@@ -23,7 +23,7 @@ import traceback
 from collections import Counter
 from zoneinfo import ZoneInfo
 
-VERSION = "gh-1.4"
+VERSION = "gh-1.5"
 ET = ZoneInfo("America/Toronto")
 UTC = dt.timezone.utc
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -628,6 +628,14 @@ def weekend_check(prev_doc, yahoo, cfg, now, status):
     return doc
 
 
+def close_wait(slot, et):
+    """Seconds to wait before a close pull. Closing auctions keep settling for a few minutes after 16:00: on Dec 10, 2026
+    24 of 209 names ended up to 0.3% away from a 16:04 pull. A pull that starts between 16:00:00 and 16:07:29 waits until
+    16:07:30, which still lands before the 16:10 report."""
+    sec = et.minute * 60 + et.second
+    return 450 - sec if slot == "close" and et.hour == 16 and sec < 450 else 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--slot", default="")
@@ -639,6 +647,11 @@ def main():
     t0 = time.time()
     now = dt.datetime.now(UTC)
     slot = (a.slot or "").strip() or auto_slot(now.astimezone(ET))
+    wait = close_wait(slot, now.astimezone(ET)) if not a.mock else 0
+    if wait:
+        log("close pull: waiting %d s for the official closing prices to settle" % wait)
+        time.sleep(wait)
+        now = dt.datetime.now(UTC)
     os.makedirs(a.out, exist_ok=True)
     prev_doc = None
     try:
