@@ -23,7 +23,7 @@ import traceback
 from collections import Counter
 from zoneinfo import ZoneInfo
 
-VERSION = "gh-1.3"
+VERSION = "gh-1.4"
 ET = ZoneInfo("America/Toronto")
 UTC = dt.timezone.utc
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -197,6 +197,9 @@ def shape(q):
                     "change_pct": round(num(q.get("regularMarketChangePercent")) or 0.0, 3)
                     if num(q.get("regularMarketChangePercent")) is not None else None},
         "pre": None, "post": None,
+        # gh-1.4: where the price sits against the past year, from the same batch feed (percent change over 52 weeks)
+        "high_52w": num(q.get("fiftyTwoWeekHigh")), "low_52w": num(q.get("fiftyTwoWeekLow")),
+        "dma_200": num(q.get("twoHundredDayAverage")), "chg_52w_pct": num(q.get("fiftyTwoWeekChangePercent")),
     }
     for key, p, t in (("pre", "preMarketPrice", "preMarketTime"), ("post", "postMarketPrice", "postMarketTime")):
         if num(q.get(p)) and ts(q.get(t)):
@@ -262,6 +265,8 @@ def macro_block(raw, now):
         if key in YIELDS and p and p > 20:
             p, pc, note = p / 10, (pc / 10 if pc else pc), "divided by 10 (old x10 quoting)"
         d = {"yahoo": sym, "price": p, "prev_close": pc, "time": iso(t), "market_state": q.get("marketState")}
+        if key not in YIELDS:
+            d["high_52w"] = num(q.get("fiftyTwoWeekHigh"))  # gh-1.4: the report's market line needs the S&P 500's
         if key in CRYPTO and t:
             d["age_min"] = round((now - t).total_seconds() / 60, 1)
             d["fresh"] = d["age_min"] <= 15

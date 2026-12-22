@@ -49,7 +49,7 @@ def main(out="out"):
         try:
             for attempt in range(3):
                 resp = y.s.get("https://query2.finance.yahoo.com/v10/finance/quoteSummary/" + sym,
-                               params={"modules": "financialData,calendarEvents,defaultKeyStatistics",
+                               params={"modules": "financialData,calendarEvents,defaultKeyStatistics,earningsTrend",
                                        "crumb": y.crumb, "formatted": "false"}, timeout=25)
                 y.requests += 1
                 if resp.status_code == 429:
@@ -67,6 +67,16 @@ def main(out="out"):
                          street_n=raw(fd.get("numberOfAnalystOpinions")), rec=fd.get("recommendationKey"),
                          fcf=num(raw(fd.get("freeCashflow"))), revenue_growth=num(raw(fd.get("revenueGrowth"))),
                          last_split=ks.get("lastSplitFactor"), last_split_date=iso(ts(raw(ks.get("lastSplitDate")))))
+                # Dec 21, 2026: this and next fiscal year's Street estimates, and where the EPS figure stood 90 days ago.
+                # Yahoo keeps the old year-end label on "0y" for a few weeks after a year-end report: when "end" is
+                # already past, the figures belong to the year after it.
+                for x in (r0.get("earningsTrend") or {}).get("trend") or []:
+                    if x.get("period") in ("0y", "+1y"):
+                        ee, et_, re_ = x.get("earningsEstimate") or {}, x.get("epsTrend") or {}, x.get("revenueEstimate") or {}
+                        d["est_" + ("y0" if x["period"] == "0y" else "y1")] = {
+                            "end": x.get("endDate"), "eps": num(raw(ee.get("avg"))), "eps_n": raw(ee.get("numberOfAnalysts")),
+                            "eps_90d_ago": num(raw(et_.get("90daysAgo"))), "eps_30d_ago": num(raw(et_.get("30daysAgo"))),
+                            "year_ago_eps": num(raw(ee.get("yearAgoEps"))), "revenue": num(raw(re_.get("avg")))}
                 e = (ce.get("earnings") or {})
                 dates = [iso(ts(raw(x))) for x in (e.get("earningsDate") or [])]
                 d["calendar_earnings"] = [x for x in dates if x]
