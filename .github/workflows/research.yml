@@ -14,11 +14,11 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
       - run: pip install -q -r requirements.txt numpy requests
-      - run: python scratch/research.py "$RUNNER_TEMP/out"
+      - run: python scratch/research.py "$RUNNER_TEMP/out" "LLY MRK ABBV PFE AMGN ABT MDT ISRG SYK BSX UNH ELV CI HUM CNC HCA THC UHS DVA LH LMT RTX NOC GD BA PLTR LHX LDOS CACI BAH CW TDG WWD HEI BWXT BAESY RHM.DE LDO.MI HO.PA SAAB-B.ST PLAB ENTG BRKR AMAT KLAC ASML 429A.T 7912.T 2338.TW 6677.T 7741.T 5201.T 4063.T 4183.T 6951.T MYCR.ST SMHN.DE 6920.T 7731.T 7751.T IONQ QNT RGTI QBTS INFQ XNDU QUBT HQ ARQQ BTQ IBM GOOG MSFT AMZN NVDA KEYS FORM COHR MKSI 6965.T AMKBY HLAG.DE MATX DAC ESEA SBLK GNK FRO STNG INSW UPS FDX DHL.DE ZTO 002352.SZ CHRW EXPD GXO XPO JBHT GE HWM MCK COR CAH ZTS IDXX EW DXCM RMD BDX GEHC VEEV CVS BMY GILD REGN TXT DRS MRCY ESLT CAE LOAR KRMN CRS UNP CSX NSC CP CNI ODFL SAIA LSTR NVMI CAMT NVS TXN CDRE VVX PSN SARO FTAI MTSI RMBS APH TT ETN DD CCJ WST PODD STE ALGN COO MTD WAT QGEN DGX INSM NTRA EXEL UTHR JAZZ MEDP ENSG CHE HEI-A TMO DHR VRTX AZN JNJ TDY HII AXON KTOS AVAV MOG-A ATI UBER TSM LRCX ADI MPWR ONTO TER PH HON GMED NOVT CPRT WMS HONA NET ESTC RDNT SNOW GOOGL INTC AAPL AVGO MU AMD CSCO PANW TSLA META WMT QCOM DHT TNK DAL UAL RXO LUV R LYFT CAR GM F URI"
       - run: |
           cd "$RUNNER_TEMP/out" && ls -la && du -sh .
-          git init -q -b research-dec24-data
+          git init -q -b research-dec24-data2
           git config user.name "tfsa-price-robot"
           git config user.email "tfsa-price-robot@users.noreply.github.com"
           git add -A && git commit -qm "one-off research data"
-          git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" research-dec24-data
+          git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" research-dec24-data2
