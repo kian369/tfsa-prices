@@ -23,7 +23,7 @@ import traceback
 from collections import Counter
 from zoneinfo import ZoneInfo
 
-VERSION = "gh-1.5"
+VERSION = "gh-1.6"
 ET = ZoneInfo("America/Toronto")
 UTC = dt.timezone.utc
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -34,7 +34,7 @@ MACRO = {
     "vix": "^VIX", "sp500": "^GSPC", "nasdaq": "^IXIC", "tsx": "^GSPTSE",
     "sp_futures": "ES=F", "nasdaq_futures": "NQ=F",
     "bitcoin": "BTC-USD", "ether": "ETH-USD", "solana": "SOL-USD",
-    "usdcad": "CAD=X", "dxy": "DX-Y.NYB", "spy": "SPY", "xiu": "XIU.TO",
+    "usdcad": "CAD=X", "dxy": "DX-Y.NYB", "spy": "SPY", "vt": "VT", "xiu": "XIU.TO",
 }
 YIELDS = {"us10y_yield", "us5y_yield", "us13w_yield", "us30y_yield"}
 CRYPTO = ("bitcoin", "ether", "solana")
@@ -363,6 +363,7 @@ def build(slot, tickers, raw, cfg, now, prev_doc):
         cur = (r.get("currency") or "").upper()
         if q.get("currency") and cur and q["currency"].upper() != cur:
             notes.append("feed currency %s, list says %s" % (q["currency"], cur))
+            fresh = False  # gh-1.6: a quote in the wrong currency is never usable, not just noted
         pc = q["regular"].get("prev_close")
         bp = q["best"]["price"]
         q["suspect"] = bool(pc and bp and abs(bp / pc - 1) * 100 > cfg["suspect_pct"])
