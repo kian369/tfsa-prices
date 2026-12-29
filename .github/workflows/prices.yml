@@ -66,7 +66,7 @@ jobs:
               slot = ""
               if 9 * 60 + 40 <= m <= 10 * 60 + 40:
                   slot = "open" if wk else "weekend"
-              elif 15 * 60 + 50 <= m <= 16 * 60 + 50:
+              elif 16 * 60 <= m <= 16 * 60 + 50:  # never before the 16:00 close (Dec 29, 2026)
                   slot = "close" if wk else ""
               elif 19 * 60 + 40 <= m <= 20 * 60 + 40:
                   slot = "night" if wk else "weekend_check"
@@ -100,7 +100,10 @@ jobs:
           try:
               s = json.load(open(os.path.join(os.environ["RUNNER_TEMP"], "prev", "tfsa_robot_status.json")))
               age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(s["last_attempt"].replace("Z", "+00:00"))).total_seconds()
-              if os.environ["TIMER"] == "yes" and s.get("ok") and s.get("slot") == os.environ["SLOT"] and age < 25 * 60:
+              # Dec 29, 2026: a pull that came back mostly stale does not count as done (a late GitHub timer pulled the
+              # close at 15:59 that day, 218 of 224 names were marked stale and both real starts skipped themselves)
+              good = (s.get("fresh") or 0) >= 0.9 * (s.get("requested") or 1)
+              if os.environ["TIMER"] == "yes" and s.get("ok") and good and s.get("slot") == os.environ["SLOT"] and age < 25 * 60:
                   skip = "yes"
           except Exception:
               pass
