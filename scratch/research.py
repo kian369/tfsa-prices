@@ -23,9 +23,8 @@ def get(url, params=None, tries=4):
     return None
 q = y.quote(L + REF)
 mods = "price,financialData,defaultKeyStatistics,summaryDetail,earningsTrend,assetProfile,calendarEvents,earningsHistory"
-B = [["annualTotalRevenue"], ["annualOperatingIncome", "annualDilutedEPS"], ["annualEBITDA", "annualFreeCashFlow"], ["annualInvestedCapital", "annualTaxRateForCalcs"], ["annualDilutedAverageShares", "annualTotalDebt"],
-     ["trailingTotalRevenue", "trailingEBITDA"], ["trailingOperatingIncome", "trailingFreeCashFlow"], ["trailingDilutedEPS", "trailingOperatingCashFlow"], ["quarterlyTotalRevenue"], ["quarterlyDilutedEPS", "quarterlyOperatingIncome"],
-     ["quarterlyOrdinarySharesNumber", "quarterlyTotalDebt"], ["quarterlyCashCashEquivalentsAndShortTermInvestments"], ["annualPeRatio", "annualForwardPeRatio"], ["annualEnterprisesValueEBITDARatio"]]
+B = [["annualOperatingRevenue"], ["annualTotalRevenue"], ["annualDilutedEPS"], ["annualNormalizedDilutedEPS", "annualBasicEPS"], ["annualOperatingIncome"], ["annualEBITDA"], ["annualNormalizedEBITDA"], ["annualFreeCashFlow"], ["annualInvestedCapital"], ["annualTaxRateForCalcs"],
+     ["annualTotalDebt"], ["annualDilutedAverageShares"], ["trailingEBITDA"], ["trailingDilutedEPS"], ["trailingFreeCashFlow"], ["annualPeRatio"], ["trailingPeRatio"], ["trailingForwardPeRatio"], ["quarterlyForwardPeRatio"], ["quarterlyPeRatio"], ["annualForwardPeRatio"]]
 through = fp.last_completed_friday(now); res, arrs = {}, {}; p1 = int(dt.datetime(2006, 1, 1).timestamp()); p2 = int(time.time()) + 86400
 for i, s in enumerate(L + REF):
     d = {"quote": q.get(s) or {}}
@@ -55,6 +54,6 @@ for i, s in enumerate(L + REF):
     res[s] = d
     if i % 15 == 0: log("%d/%d %s %s" % (i, len(L), s, {k: len(v) for k, v in (d.get("fs") or {}).items()}))
     time.sleep(.05)
-np.savez_compressed(os.path.join(OUT, "daily29.npz"), **arrs)
-gzip.open(os.path.join(OUT, "mono29.json.gz"), "wt").write(json.dumps({"pulled_at": now.isoformat(), "names": res}))
+np.savez_compressed(os.path.join(OUT, "daily29b.npz"), **arrs)
+gzip.open(os.path.join(OUT, "mono29b.json.gz"), "wt").write(json.dumps({"pulled_at": now.isoformat(), "names": res}))
 log("done %d, errors %s" % (len(res), [s for s, d in res.items() if "sum_err" in d or "bar_err" in d]))
