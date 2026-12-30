@@ -14,7 +14,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
       - run: pip install -q -r requirements.txt numpy requests
-      - run: python scratch/research.py "$RUNNER_TEMP/out" "WM RSG WCN CNR.TO CP.TO UNP CSX V MA SPGI MCO MSCI ICE CME NDAQ X.TO LYV CPRT CTAS LIN MSI IFC.TO CSU.TO TDG OTIS ROL FICO VRSK COST TRI.TO"
+      - run: python scratch/research.py "$RUNNER_TEMP/out"
       - run: |
           cd "$RUNNER_TEMP/out" && ls -la && du -sh .
           git init -q -b research-dec24-data2
