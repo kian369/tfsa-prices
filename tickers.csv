@@ -186,6 +186,14 @@ KEYS,KEYS,watch,USD
 APH,APH,watch,USD
 ETN,ETN,watch,USD
 TT,TT,watch,USD
+SPGI,SPGI,watch,USD
+MSI,MSI,watch,USD
+WM,WM,watch,USD
+CP,CP,watch,USD
+WPM,WPM,watch,USD
+WAB,WAB,watch,USD
+FIX,FIX,watch,USD
+HUBB,HUBB,watch,USD
 ABSI,ABSI,pass,USD
 AMBA,AMBA,pass,USD
 ASST,ASST,pass,USD
