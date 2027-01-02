@@ -1,0 +1,16 @@
+{
+ "last_attempt": "2027-01-02T14:56:43Z",
+ "slot": "weekend",
+ "ok": true,
+ "requested": 232,
+ "errors": [],
+ "robot": "gh-1.6",
+ "movement_check": null,
+ "last_success": "2027-01-02T14:56:43Z",
+ "quoted": 232,
+ "fresh": 232,
+ "source": "yahoo: v7-batch (curl_cffi 0.18.0, yahooquery 3.13.0, yfinance 1.9.0)",
+ "seconds": 9.1,
+ "yahoo_requests": 9,
+ "log_tail": []
+}
